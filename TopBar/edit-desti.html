@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan With Us - Edit Destination</title>
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <link rel="stylesheet" href="../style/index.css" />
+    <link rel="stylesheet" href="../style/navbar.css" />
+    <link rel="stylesheet" href="../style/desti.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="../index.html" class="logo"><img src="../img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="../dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="../all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="../favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="../report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="../img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="profile.html"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="../Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="../Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <main class="main-page">
+      <section class="main-panel plan-panel" id="plan">
+        <div class="form-card plan-card">
+          <h2>EDIT DESTINATION</h2>
+          <p class="plan-intro">
+            Change the details of the place and the trip, then save.
+          </p>
+
+          <form action="../index.html" method="get">
+            <!-- 1. The destination -->
+            <fieldset>
+              <legend>1. The destination</legend>
+
+              <div class="field">
+                <label for="destination">Destination name</label>
+                <input
+                  type="text"
+                  id="destination"
+                  name="destination"
+                  placeholder="e.g. Angkor Wat"
+                  value="Angkor Wat"
+                  required
+                />
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <label for="country">Country</label>
+                  <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    placeholder="Cambodia"
+                    value="Cambodia"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="city">City / Province</label>
+                  <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Siem Reap"
+                    value="Siem Reap"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                  <option selected>Temple &amp; Culture</option>
+                  <option>Beach &amp; Island</option>
+                  <option>Nature &amp; Adventure</option>
+                  <option>City &amp; Food</option>
+                </select>
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <label for="start-date">Start date</label>
+                  <input
+                    type="date"
+                    id="start-date"
+                    name="start-date"
+                    value="2026-12-10"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="end-date">End date</label>
+                  <input
+                    type="date"
+                    id="end-date"
+                    name="end-date"
+                    value="2026-12-13"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="description">About this place</label>
+                <textarea
+                  id="description"
+                  name="description"
+                  rows="4"
+                  placeholder="What makes this place special?"
+                >
+The largest religious monument in the world, famous for sunrise views.</textarea
+                >
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <label for="price">Average cost per person (USD)</label>
+                  <input
+                    type="number"
+                    id="price"
+                    name="price"
+                    min="0"
+                    value="37"
+                  />
+                </div>
+                <div class="field">
+                  <label for="days">Suggested days</label>
+                  <input
+                    type="number"
+                    id="days"
+                    name="days"
+                    min="1"
+                    value="3"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Best season</label>
+                <div class="chips">
+                  <label class="chip">
+                    <input type="checkbox" name="season" value="dry" checked />
+                    <span>Dry (Nov-Apr)</span>
+                  </label>
+                  <label class="chip">
+                    <input type="checkbox" name="season" value="rainy" />
+                    <span>Rainy (May-Oct)</span>
+                  </label>
+                  <label class="chip">
+                    <input type="checkbox" name="season" value="all" />
+                    <span>All year</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 2. Travelers -->
+            <fieldset>
+              <legend>2. Travelers</legend>
+
+              <div class="row">
+                <div class="field">
+                  <label for="adults">Adults</label>
+                  <input
+                    type="number"
+                    id="adults"
+                    name="adults"
+                    min="1"
+                    max="20"
+                    value="2"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="children">Children</label>
+                  <input
+                    type="number"
+                    id="children"
+                    name="children"
+                    min="0"
+                    max="20"
+                    value="0"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Who is traveling?</label>
+                <div class="chips">
+                  <label class="chip">
+                    <input type="radio" name="group" value="Solo" required />
+                    <span>Solo</span>
+                  </label>
+                  <label class="chip">
+                    <input type="radio" name="group" value="Couple" checked />
+                    <span>Couple</span>
+                  </label>
+                  <label class="chip">
+                    <input type="radio" name="group" value="Family" />
+                    <span>Family</span>
+                  </label>
+                  <label class="chip">
+                    <input type="radio" name="group" value="Friends" />
+                    <span>Friends</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- 3. Interests -->
+            <fieldset>
+              <legend>3. What do you like? (pick any)</legend>
+
+              <div class="chips">
+                <label class="chip">
+                  <input type="checkbox" name="interests" value="Beach" />
+                  <span>Beach</span>
+                </label>
+                <label class="chip">
+                  <input
+                    type="checkbox"
+                    name="interests"
+                    value="Culture"
+                    checked
+                  />
+                  <span>Culture</span>
+                </label>
+                <label class="chip">
+                  <input
+                    type="checkbox"
+                    name="interests"
+                    value="Food"
+                    checked
+                  />
+                  <span>Food</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="interests" value="Adventure" />
+                  <span>Adventure</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="interests" value="Nature" />
+                  <span>Nature</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="interests" value="Shopping" />
+                  <span>Shopping</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="interests" value="Nightlife" />
+                  <span>Nightlife</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- 4. Budget & stay -->
+            <fieldset>
+              <legend>4. Budget and stay</legend>
+
+              <div class="row">
+                <div class="field">
+                  <label for="budget">Budget per person</label>
+                  <select id="budget" name="budget" required>
+                    <option value="">Choose one...</option>
+                    <option value="Low">Low (under $500)</option>
+                    <option value="Medium" selected>
+                      Medium ($500 - $1,500)
+                    </option>
+                    <option value="High">High (over $1,500)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="transport">Transport</label>
+                  <select id="transport" name="transport">
+                    <option value="">Choose one...</option>
+                    <option value="Flight">Flight</option>
+                    <option value="Bus" selected>Bus</option>
+                    <option value="Train">Train</option>
+                    <option value="Car">Car</option>
+                    <option value="Boat">Boat</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="stay">Where do you want to stay?</label>
+                <select id="stay" name="stay">
+                  <option value="">Choose one...</option>
+                  <option value="Hotel" selected>Hotel</option>
+                  <option value="Resort">Resort</option>
+                  <option value="Guesthouse">Guesthouse / Hostel</option>
+                  <option value="Homestay">Homestay</option>
+                  <option value="Apartment">Apartment / Villa</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <!-- 5. Notes -->
+            <fieldset>
+              <legend>5. Anything else?</legend>
+
+              <div class="field">
+                <label for="notes">Special requests</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  placeholder="Food allergies, must-see places, accessibility needs..."
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <a href="../index.html#destinations" class="btn-cancel">Cancel</a>
+              <button type="submit" class="btn-primary">Save changes</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

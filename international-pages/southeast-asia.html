@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <title>Explore Southeast Asia | MIREDIAN</title>
+
+    <!-- Bootstrap 5 (CSS only) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- MIREDIAN CSS -->
+    <link rel="stylesheet" href="../style/details.css">
+    <link rel="stylesheet" href="../style/navbar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="../index.html" class="logo"><img src="../img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="../dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="../all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="../TopBar/plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="../favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="../TopBar/about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="../report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="../img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="../TopBar/profile.html"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="../TopBar/setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="../Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="../Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <p class="hero-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            <h1>Discover Southeast Asia</h1>
+            <p class="hero-description">Discover the beauty, culture, history, and unforgettable destinations of Southeast Asia.</p>
+            <a href="#all-destinations" class="hero-button">Explore Destinations</a>
+        </div>
+    </section>
+    <main class="container py-5" id="all-destinations">
+        
+        <section class="text-center mb-4">
+            <h2>Explore All Destinations</h2>
+            <p>45 destinations in Southeast Asia</p>
+            <div class="country-nav"><a href="#c-brunei" class="btn btn-outline-primary btn-sm">Brunei</a><a href="#c-indonesia" class="btn btn-outline-primary btn-sm">Indonesia</a><a href="#c-laos" class="btn btn-outline-primary btn-sm">Laos</a><a href="#c-malaysia" class="btn btn-outline-primary btn-sm">Malaysia</a><a href="#c-myanmar" class="btn btn-outline-primary btn-sm">Myanmar</a><a href="#c-philippines" class="btn btn-outline-primary btn-sm">Philippines</a><a href="#c-singapore" class="btn btn-outline-primary btn-sm">Singapore</a><a href="#c-timor-leste" class="btn btn-outline-primary btn-sm">Timor-Leste</a><a href="#c-vietnam" class="btn btn-outline-primary btn-sm">Vietnam</a></div>
+        </section>
+        <section id="c-brunei" class="mb-5 country-section">
+            <h3 class="mb-3">Brunei <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/sultan%20omar%20ali%20saifuddien%20mosque.jpg" class="card-img-top" alt="Sultan Omar Ali Saifuddien Mosque" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Sultan Omar Ali Saifuddien Mosque</h5>
+                    <p class="text-muted">Brunei</p>
+                    <p class="card-text">Sultan Omar Ali Saifuddien Mosque is one of Brunei&#x27;s most famous landmarks and a beautiful example of Islamic architecture. Located in the capital city of Bandar Seri Begawan, the mosque is admired for its golden dome, elegant marble structure, and peaceful lagoon. It represents the country&#x27;s Islamic heritage and cultural identity.</p>
+                    <p><strong>Category:</strong> Religious &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/sultan-omar-ali-saifuddien-mosque.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/ulu%20temburong%20national%20park.jpg" class="card-img-top" alt="Ulu Temburong National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Ulu Temburong National Park</h5>
+                    <p class="text-muted">Brunei</p>
+                    <p class="card-text">Ulu Temburong National Park is one of Brunei&#x27;s most remarkable natural treasures. Located in the Temburong District, the park protects a vast area of tropical rainforest filled with diverse wildlife, rivers, and beautiful landscapes. It is an ideal destination for nature lovers and travelers seeking an unforgettable rainforest adventure.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/ulu-temburong-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/kampong%20ayer.jpg" class="card-img-top" alt="Kampong Ayer" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Kampong Ayer</h5>
+                    <p class="text-muted">Brunei</p>
+                    <p class="card-text">Kampong Ayer is a historic water village located along the Brunei River in Bandar Seri Begawan. Known for its traditional houses built on stilts above the water, the village represents an important part of Brunei&#x27;s cultural heritage. Visitors can explore its wooden walkways, discover traditional lifestyles, and enjoy beautiful views of the river.</p>
+                    <p><strong>Category:</strong> Cultural &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $55</p>
+                    <a href="../destinations/kampong-ayer.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/royal%20regalia%20museum.jpg" class="card-img-top" alt="Royal Regalia Museum" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Royal Regalia Museum</h5>
+                    <p class="text-muted">Brunei</p>
+                    <p class="card-text">The Royal Regalia Museum is one of Brunei&#x27;s most important cultural attractions. Located in the heart of Bandar Seri Begawan, the museum displays royal treasures, ceremonial objects, historical photographs, and gifts presented to the Sultan. It offers visitors an opportunity to discover Brunei&#x27;s royal heritage and the history of its monarchy.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/royal-regalia-museum.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/tasek%20merimbun%20heritage%20park.jpg" class="card-img-top" alt="Tasek Merimbun Heritage Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Tasek Merimbun Heritage Park</h5>
+                    <p class="text-muted">Brunei</p>
+                    <p class="card-text">Tasek Merimbun Heritage Park is one of Brunei&#x27;s most beautiful natural attractions. Located in Tutong District, it is famous for its large blackwater lake, surrounding wetlands, and rich biodiversity. Recognized as an ASEAN Heritage Park, the destination offers visitors a peaceful environment to explore nature, discover wildlife, and learn about traditional Dusun culture.</p>
+                    <p><strong>Category:</strong> Nature &amp; Wildlife</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/tasek-merimbun-heritage-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-indonesia" class="mb-5 country-section">
+            <h3 class="mb-3">Indonesia <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/borobudur%20temple.jpg" class="card-img-top" alt="Borobudur Temple" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Borobudur Temple</h5>
+                    <p class="text-muted">Indonesia</p>
+                    <p class="card-text">Borobudur Temple is a magnificent Buddhist monument located in Central Java, Indonesia. Famous for its impressive stone architecture, detailed carvings, and peaceful atmosphere, it is one of Southeast Asia&#x27;s most remarkable historical landmarks.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $50</p>
+                    <a href="../destinations/borobudur-temple.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mount%20bromo.jpg" class="card-img-top" alt="Mount Bromo" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mount Bromo</h5>
+                    <p class="text-muted">Indonesia</p>
+                    <p class="card-text">Mount Bromo is an active volcano located in East Java, Indonesia. Famous for its dramatic volcanic landscape, vast sea of sand, and spectacular sunrise views, it is one of Indonesia&#x27;s most popular natural attractions.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/mount-bromo.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/bali.jpg" class="card-img-top" alt="Bali" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bali</h5>
+                    <p class="text-muted">Indonesia</p>
+                    <p class="card-text">Bali is a beautiful Indonesian island famous for its tropical beaches, green rice terraces, ancient temples, traditional arts, and vibrant culture. It offers visitors a combination of relaxation, adventure, and cultural experiences.</p>
+                    <p><strong>Category:</strong> Island &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/bali.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/komodo%20national%20park.jpg" class="card-img-top" alt="Komodo National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Komodo National Park</h5>
+                    <p class="text-muted">Indonesia</p>
+                    <p class="card-text">Komodo National Park is a remarkable natural destination in Indonesia, famous for its Komodo dragons, beautiful islands, coral reefs, and diverse marine wildlife. It offers visitors opportunities to explore unique ecosystems and spectacular coastal landscapes.</p>
+                    <p><strong>Category:</strong> Wildlife &amp; Nature</p>
+                    <p><strong>Estimated Budget:</strong> $150</p>
+                    <a href="../destinations/komodo-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/raja%20ampat.jpg" class="card-img-top" alt="Raja Ampat" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Raja Ampat</h5>
+                    <p class="text-muted">Indonesia</p>
+                    <p class="card-text">Raja Ampat is a spectacular archipelago in Southwest Papua, Indonesia, famous for its turquoise waters, limestone islands, coral reefs, and extraordinary marine biodiversity. It is considered one of the world&#x27;s most remarkable marine destinations.</p>
+                    <p><strong>Category:</strong> Island &amp; Marine Nature</p>
+                    <p><strong>Estimated Budget:</strong> $150</p>
+                    <a href="../destinations/raja-ampat.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-laos" class="mb-5 country-section">
+            <h3 class="mb-3">Laos <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/luang%20prabang.jpg" class="card-img-top" alt="Luang Prabang" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Luang Prabang</h5>
+                    <p class="text-muted">Laos</p>
+                    <p class="card-text">Luang Prabang is a beautiful historic town in northern Laos, famous for its golden temples, traditional wooden houses, French colonial architecture, and peaceful atmosphere along the Mekong River. Surrounded by mountains and lush greenery, it offers visitors a wonderful combination of history, culture, spirituality, and natural beauty.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/luang-prabang.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/kuang%20si%20falls.jpg" class="card-img-top" alt="Kuang Si Falls" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Kuang Si Falls</h5>
+                    <p class="text-muted">Laos</p>
+                    <p class="card-text">Kuang Si Falls is one of the most beautiful natural attractions in Laos, famous for its cascading turquoise waterfalls, limestone formations, and peaceful tropical forest. Located near Luang Prabang, this stunning destination offers visitors a refreshing escape into nature, with scenic walking paths and picturesque pools surrounded by lush greenery.</p>
+                    <p><strong>Category:</strong> Nature &amp; Landscape</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/kuang-si-falls.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/vang%20vieng.jpg" class="card-img-top" alt="Vang Vieng" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Vang Vieng</h5>
+                    <p class="text-muted">Laos</p>
+                    <p class="card-text">Vang Vieng is a scenic town in central Laos, surrounded by dramatic limestone mountains, green rice fields, caves, and the beautiful Nam Song River. Known for its outdoor adventures and peaceful countryside, it is a popular destination for travelers who enjoy nature, photography, and exciting activities.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/vang-vieng.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/plain%20of%20jars.jpg" class="card-img-top" alt="Plain of Jars" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Plain of Jars</h5>
+                    <p class="text-muted">Laos</p>
+                    <p class="card-text">The Plain of Jars is one of the most mysterious archaeological sites in Laos, famous for thousands of enormous ancient stone jars scattered across grassy plateaus and rolling hills. These remarkable stone structures create a fascinating landscape that offers visitors a glimpse into the ancient history and traditions of the region.</p>
+                    <p><strong>Category:</strong> Archaeological &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/plain-of-jars.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/wat%20phou.jpg" class="card-img-top" alt="Wat Phou" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Wat Phou</h5>
+                    <p class="text-muted">Laos</p>
+                    <p class="card-text">Wat Phou is an ancient Khmer temple complex located at the foot of Mount Phou Kao in southern Laos. Famous for its sandstone architecture, historic stairways, beautiful carvings, and mountain scenery, this remarkable site reflects the cultural and religious influence of the ancient Khmer civilization. It is one of Southeast Asia&#x27;s most important archaeological destinations.</p>
+                    <p><strong>Category:</strong> Historical &amp; Religious</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/wat-phou.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-malaysia" class="mb-5 country-section">
+            <h3 class="mb-3">Malaysia <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/petronas%20twin%20towers.jpg" class="card-img-top" alt="Petronas Twin Towers" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Petronas Twin Towers</h5>
+                    <p class="text-muted">Malaysia</p>
+                    <p class="card-text">The Petronas Twin Towers are iconic skyscrapers located in Kuala Lumpur, Malaysia. Standing at 452 meters, they are famous for their impressive modern architecture and breathtaking city views.</p>
+                    <p><strong>Category:</strong> City &amp; Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/petronas-twin-towers.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/batu%20caves.jpg" class="card-img-top" alt="Batu Caves" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Batu Caves</h5>
+                    <p class="text-muted">Malaysia</p>
+                    <p class="card-text">Batu Caves is a famous limestone hill and Hindu religious site located near Kuala Lumpur, Malaysia. It is known for its colorful staircase, impressive golden statue, ancient caves, and beautiful natural surroundings.</p>
+                    <p><strong>Category:</strong> Cultural &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $35</p>
+                    <a href="../destinations/batu-caves.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/langkawi%20island.jpg" class="card-img-top" alt="Langkawi" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Langkawi</h5>
+                    <p class="text-muted">Malaysia</p>
+                    <p class="card-text">Langkawi is a beautiful tropical archipelago located in the Andaman Sea, off the northwest coast of Malaysia. It is famous for its sandy beaches, turquoise waters, green mountains, waterfalls, and relaxing island atmosphere.</p>
+                    <p><strong>Category:</strong> Island &amp; Natural</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/langkawi.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/george%20town.jpg" class="card-img-top" alt="George Town, Penang" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">George Town, Penang</h5>
+                    <p class="text-muted">Malaysia</p>
+                    <p class="card-text">George Town is the historic capital of Penang, Malaysia, known for its colonial architecture, traditional shophouses, colorful street art, multicultural communities, and famous local food. It is one of Southeast Asia&#x27;s most fascinating heritage destinations.</p>
+                    <p><strong>Category:</strong> Cultural &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/george-town-penang.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mount%20kinabalu.jpg" class="card-img-top" alt="Mount Kinabalu" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mount Kinabalu</h5>
+                    <p class="text-muted">Malaysia</p>
+                    <p class="card-text">Mount Kinabalu is the highest mountain in Malaysia, located in Sabah on the island of Borneo. Standing at approximately 4,095 meters above sea level, it is famous for its dramatic granite peaks, rich biodiversity, cool mountain climate, and breathtaking natural scenery.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $150</p>
+                    <a href="../destinations/mount-kinabalu.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-myanmar" class="mb-5 country-section">
+            <h3 class="mb-3">Myanmar <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/shwedagon%20pagoda.jpg" class="card-img-top" alt="Shwedagon Pagoda" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Shwedagon Pagoda</h5>
+                    <p class="text-muted">Myanmar</p>
+                    <p class="card-text">Shwedagon Pagoda is one of Myanmar&#x27;s most famous religious and cultural landmarks. Located on Singuttara Hill in Yangon, this magnificent golden Buddhist stupa is admired for its impressive architecture, spiritual atmosphere, and beautiful decorations.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/shwedagon-pagoda.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/bagan%20ancient%20city.jpg" class="card-img-top" alt="Bagan Ancient City" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bagan Ancient City</h5>
+                    <p class="text-muted">Myanmar</p>
+                    <p class="card-text">Bagan is an extraordinary ancient city in central Myanmar, famous for its thousands of Buddhist temples, pagodas, and stupas spread across a vast archaeological landscape. Its historic architecture, peaceful countryside, and beautiful sunrise views make it one of Myanmar&#x27;s most remarkable cultural destinations.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/bagan-ancient-city.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/inle%20lake.jpg" class="card-img-top" alt="Inle Lake" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Inle Lake</h5>
+                    <p class="text-muted">Myanmar</p>
+                    <p class="card-text">Inle Lake is a beautiful freshwater lake surrounded by mountains, traditional stilt-house villages, and floating gardens. It is famous for its unique fishing culture, traditional boat transportation, and peaceful natural scenery.</p>
+                    <p><strong>Category:</strong> Nature &amp; Culture</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/inle-lake.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mandalay%20palace.jpg" class="card-img-top" alt="Mandalay Palace" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mandalay Palace</h5>
+                    <p class="text-muted">Myanmar</p>
+                    <p class="card-text">Mandalay Palace is a historic royal palace surrounded by a large moat and fortified walls. Located in the heart of Mandalay, it is famous for its traditional Burmese architecture, golden palace buildings, and important connection to Myanmar&#x27;s royal history.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/mandalay-palace.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/golden%20rock.jpg" class="card-img-top" alt="Golden Rock (Kyaiktiyo Pagoda)" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Golden Rock (Kyaiktiyo Pagoda)</h5>
+                    <p class="text-muted">Myanmar</p>
+                    <p class="card-text">Golden Rock is one of Myanmar&#x27;s most remarkable religious landmarks. Located on Mount Kyaiktiyo, this enormous golden boulder appears to balance on the edge of a mountain. It is an important Buddhist pilgrimage destination known for its spiritual atmosphere and spectacular mountain scenery.</p>
+                    <p><strong>Category:</strong> Religious &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/golden-rock-kyaiktiyo-pagoda.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-philippines" class="mb-5 country-section">
+            <h3 class="mb-3">Philippines <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/chocolate%20hills.jpg" class="card-img-top" alt="Chocolate Hills" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Chocolate Hills</h5>
+                    <p class="text-muted">Philippines</p>
+                    <p class="card-text">The Chocolate Hills are one of the Philippines&#x27; most famous natural attractions, located in Bohol. This extraordinary landscape consists of more than a thousand cone-shaped hills spread across the countryside. During the dry season, the grass covering the hills turns brown, creating their famous chocolate-like appearance.</p>
+                    <p><strong>Category:</strong> Nature &amp; Landscape</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/chocolate-hills.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/el%20nido%20palawan.jpg" class="card-img-top" alt="El Nido, Palawan" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">El Nido, Palawan</h5>
+                    <p class="text-muted">Philippines</p>
+                    <p class="card-text">El Nido is a beautiful coastal destination in Palawan, Philippines, famous for its turquoise lagoons, white-sand beaches, limestone cliffs, and clear tropical waters. It is one of the country&#x27;s most popular destinations for island hopping and marine adventures.</p>
+                    <p><strong>Category:</strong> Island &amp; Beach</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/el-nido-palawan.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mayon%20volcano.jpg" class="card-img-top" alt="Mayon Volcano" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mayon Volcano</h5>
+                    <p class="text-muted">Philippines</p>
+                    <p class="card-text">Mayon Volcano is one of the Philippines&#x27; most famous natural landmarks, located in Albay province. It is widely known for its remarkably symmetrical cone shape, green surroundings, and dramatic volcanic landscape. Visitors can admire its beauty from several viewpoints around the region.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/mayon-volcano.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/banaue%20rice%20terraces.jpg" class="card-img-top" alt="Banaue Rice Terraces" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Banaue Rice Terraces</h5>
+                    <p class="text-muted">Philippines</p>
+                    <p class="card-text">The Banaue Rice Terraces are a remarkable landscape of ancient rice fields carved into the mountains of Ifugao in the northern Philippines. Surrounded by lush green mountains and traditional villages, they reflect generations of agricultural knowledge and the close relationship between people and nature.</p>
+                    <p><strong>Category:</strong> Cultural &amp; Nature</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/banaue-rice-terraces.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/intramuros%20manila.jpg" class="card-img-top" alt="Intramuros, Manila" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Intramuros, Manila</h5>
+                    <p class="text-muted">Philippines</p>
+                    <p class="card-text">Intramuros is the historic walled district of Manila, known for its Spanish colonial architecture, old churches, cobblestone streets, and historic landmarks. Often called the Walled City, it offers visitors a glimpse into the Philippines&#x27; colonial past and cultural heritage.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/intramuros-manila.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-singapore" class="mb-5 country-section">
+            <h3 class="mb-3">Singapore <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-nature cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/gardens%20by%20the%20bay.jpg" class="card-img-top" alt="Gardens by the Bay" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Gardens by the Bay</h5>
+                    <p class="text-muted">Singapore</p>
+                    <p class="card-text">Gardens by the Bay is a world-famous nature park known for its futuristic architecture, beautiful gardens, and impressive Supertrees. Located in the heart of Singapore, it combines nature, technology, and sustainable design to create one of the country&#x27;s most iconic attractions.</p>
+                    <p><strong>Category:</strong> Nature &amp; Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/gardens-by-the-bay.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/marina%20bay%20sands.jpg" class="card-img-top" alt="Marina Bay Sands" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Marina Bay Sands</h5>
+                    <p class="text-muted">Singapore</p>
+                    <p class="card-text">Marina Bay Sands is one of Singapore&#x27;s most recognizable landmarks, famous for its three elegant hotel towers connected by the spectacular SkyPark rooftop. Overlooking Marina Bay, this world-famous integrated resort features luxury accommodation, shopping, restaurants, entertainment, and breathtaking city views.</p>
+                    <p><strong>Category:</strong> Modern Architecture &amp; Luxury</p>
+                    <p><strong>Estimated Budget:</strong> $180</p>
+                    <a href="../destinations/marina-bay-sands.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/sentosa%20island.jpg" class="card-img-top" alt="Sentosa Island" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Sentosa Island</h5>
+                    <p class="text-muted">Singapore</p>
+                    <p class="card-text">Sentosa Island is a popular resort destination in Singapore, famous for its beautiful beaches, exciting attractions, entertainment venues, and family-friendly activities. The island offers a combination of relaxation, adventure, and luxury experiences, making it one of Singapore&#x27;s most visited tourist destinations.</p>
+                    <p><strong>Category:</strong> Island &amp; Entertainment</p>
+                    <p><strong>Estimated Budget:</strong> $150</p>
+                    <a href="../destinations/sentosa-island.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/jewel%20changi%20airport.jpg" class="card-img-top" alt="Jewel Changi Airport" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Jewel Changi Airport</h5>
+                    <p class="text-muted">Singapore</p>
+                    <p class="card-text">Jewel Changi Airport is a spectacular lifestyle and entertainment complex connected to Singapore Changi Airport. Famous for its enormous indoor waterfall, lush indoor gardens, impressive glass architecture, shopping areas, and dining experiences, it is a destination where nature and modern design come together.</p>
+                    <p><strong>Category:</strong> Architecture &amp; Shopping</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/jewel-changi-airport.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/singapore%20zoo.jpg" class="card-img-top" alt="Singapore Zoo" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Singapore Zoo</h5>
+                    <p class="text-muted">Singapore</p>
+                    <p class="card-text">Singapore Zoo is a world-renowned wildlife park famous for its naturalistic habitats, open-concept exhibits, and diverse collection of animals. Located within a lush tropical rainforest environment, the zoo provides visitors with opportunities to discover wildlife while learning about animal conservation and environmental protection.</p>
+                    <p><strong>Category:</strong> Wildlife &amp; Nature</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/singapore-zoo.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-timor-leste" class="mb-5 country-section">
+            <h3 class="mb-3">Timor-Leste <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-cultural cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/cristo%20rei%20of%20dili.jpg" class="card-img-top" alt="Cristo Rei of Dili" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Cristo Rei of Dili</h5>
+                    <p class="text-muted">Timor-Leste</p>
+                    <p class="card-text">Cristo Rei of Dili is one of the most recognizable landmarks in Timor-Leste, featuring a magnificent statue of Jesus Christ standing on a globe overlooking the beautiful coastline of Dili. Located on a scenic hill, this iconic monument offers breathtaking ocean views, peaceful surroundings, and a meaningful cultural and religious experience.</p>
+                    <p><strong>Category:</strong> Religious &amp; Sightseeing</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/cristo-rei-of-dili.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/atauro%20island.jpg" class="card-img-top" alt="Atauro Island" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Atauro Island</h5>
+                    <p class="text-muted">Timor-Leste</p>
+                    <p class="card-text">Atauro Island is a beautiful tropical island north of Dili, famous for its crystal-clear waters, colorful coral reefs, peaceful beaches, and traditional coastal villages. Surrounded by rich marine biodiversity and dramatic mountain scenery, the island is an excellent destination for visitors who enjoy snorkeling, diving, nature, and relaxing by the sea.</p>
+                    <p><strong>Category:</strong> Island &amp; Marine Nature</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/atauro-island.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/jaco%20island.jpg" class="card-img-top" alt="Jaco Island" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Jaco Island</h5>
+                    <p class="text-muted">Timor-Leste</p>
+                    <p class="card-text">Jaco Island is a beautiful, uninhabited tropical island located at the easternmost tip of Timor-Leste. Famous for its white sandy beaches, crystal-clear turquoise waters, and peaceful natural surroundings, it is one of the country&#x27;s most stunning coastal destinations.</p>
+                    <p><strong>Category:</strong> Island &amp; Beach</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/jaco-island.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mount%20ramelau.jpg" class="card-img-top" alt="Mount Ramelau" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mount Ramelau</h5>
+                    <p class="text-muted">Timor-Leste</p>
+                    <p class="card-text">Mount Ramelau, also known as Tatamailau, is the highest mountain in Timor-Leste. Rising above the surrounding landscapes, it is famous for its breathtaking mountain views, peaceful atmosphere, and beautiful sunrise experiences. It is a popular destination for hikers, nature lovers, and travelers seeking adventure.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/mount-ramelau.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/tais%20market%20dili.jpg" class="card-img-top" alt="Tais Market Dili" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Tais Market Dili</h5>
+                    <p class="text-muted">Timor-Leste</p>
+                    <p class="card-text">Tais Market Dili is a cultural shopping destination where visitors can discover traditional Timorese woven textiles known as Tais. These colorful handmade fabrics represent the country&#x27;s cultural identity, artistic creativity, and traditional craftsmanship. The market offers a wonderful opportunity to explore local culture and support Timorese artisans.</p>
+                    <p><strong>Category:</strong> Culture &amp; Traditional Crafts</p>
+                    <p><strong>Estimated Budget:</strong> $45</p>
+                    <a href="../destinations/tais-market-dili.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-vietnam" class="mb-5 country-section">
+            <h3 class="mb-3">Vietnam <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/ha%20long%20bay.jpg" class="card-img-top" alt="Ha Long Bay" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Ha Long Bay</h5>
+                    <p class="text-muted">Vietnam</p>
+                    <p class="card-text">Ha Long Bay is one of Vietnam&#x27;s most famous natural wonders, known for its emerald-green waters and thousands of towering limestone islands. Visitors can explore beautiful caves, floating villages, and peaceful beaches while enjoying breathtaking scenery.</p>
+                    <p><strong>Category:</strong> Nature &amp; Landscape</p>
+                    <p><strong>Estimated Budget:</strong> $120</p>
+                    <a href="../destinations/ha-long-bay.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/hoi%20an%20ancient%20town.jpg" class="card-img-top" alt="Hoi An Ancient Town" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Hoi An Ancient Town</h5>
+                    <p class="text-muted">Vietnam</p>
+                    <p class="card-text">Hoi An Ancient Town is a charming historic town famous for its colorful lanterns, traditional architecture, and peaceful riverside atmosphere. Once an important international trading port, it preserves a unique blend of Vietnamese, Chinese, Japanese, and European influences.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/hoi-an-ancient-town.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/hanoi%20old%20quarter.jpg" class="card-img-top" alt="Hanoi Old Quarter" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Hanoi Old Quarter</h5>
+                    <p class="text-muted">Vietnam</p>
+                    <p class="card-text">Hanoi Old Quarter is one of Vietnam&#x27;s most lively and historic neighborhoods, famous for its narrow streets, traditional shop houses, street food, and busy local markets. It offers visitors a glimpse into everyday Vietnamese life while preserving the city&#x27;s rich cultural heritage.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/hanoi-old-quarter.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/golden%20bridge.jpg" class="card-img-top" alt="Golden Bridge" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Golden Bridge</h5>
+                    <p class="text-muted">Vietnam</p>
+                    <p class="card-text">The Golden Bridge is a remarkable pedestrian bridge located in the Ba Na Hills mountain resort. Famous for its golden walkway supported by two enormous stone-like hands, the bridge offers breathtaking views of the surrounding mountains and forests. Its unique design has made it one of Vietnam&#x27;s most recognizable attractions.</p>
+                    <p><strong>Category:</strong> Architecture &amp; Sightseeing</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/golden-bridge.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/phong%20nha-ke%20bang%20national%20park.jpg" class="card-img-top" alt="Phong Nha-Ke Bang National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Phong Nha-Ke Bang National Park</h5>
+                    <p class="text-muted">Vietnam</p>
+                    <p class="card-text">Phong Nha-Ke Bang National Park is a spectacular natural destination famous for its enormous limestone mountains, ancient caves, underground rivers, and rich biodiversity. It is home to some of the world&#x27;s most impressive cave systems, including Son Doong Cave, the largest known cave passage by volume.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/phong-nha-ke-bang-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+
+        <div class="text-center mt-5">
+            <a href="../index.html" class="btn btn-outline-primary">&larr; Back to Explore Destinations</a>
+        </div>
+    </main>
+
+<footer class="website-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h3 class="footer-brand">MIREDIAN</h3>
+                <p class="footer-description">Discover beautiful destinations, explore different cultures, and create unforgettable travel experiences with us.</p>
+                <p class="footer-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../index.html#popular">Destinations</a></li>
+                    <li><a href="../dashboard.html">Dashboard</a></li>
+                    <li><a href="../report-issue.html">Report an Issue</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Explore Cambodia</h5>
+                <ul class="footer-links"><li><a href="../destinations/angkor-wat.html">Angkor Wat</a></li><li><a href="../destinations/bayon-temple.html">Bayon Temple</a></li><li><a href="../destinations/koh-rong.html">Koh Rong</a></li><li><a href="../destinations/kampot.html">Kampot</a></li></ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Contact Us</h5>
+                <ul class="footer-links footer-contact">
+                    <li><a href="tel:+85512345678"><img src="../img/logo/call.jpg" alt="Phone">+855 12 345 678</a></li>
+                    <li><a href="mailto:planwithus@travel.com"><img src="../img/logo/mail.jpg" alt="Email">planwithus@travel.com</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="../img/logo/telegram.jpg" alt="Telegram"></a>
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="../img/logo/fb.jpg" alt="Facebook"></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../img/logo/ig.jpg" alt="Instagram"></a>
+                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../img/logo/x.jpg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 Plan With Us. All Rights Reserved.</p></div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan With Us - Log in</title>
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <link rel="stylesheet" href="../style/index.css" />
+    <link rel="stylesheet" href="../style/dashboard.css" />
+  </head>
+  <body class="auth-body">
+    <main class="auth-card">
+      <!-- Left: picture panel -->
+      <aside class="auth-visual">
+        <!-- Slideshow -->
+        <input
+          type="radio"
+          name="slide"
+          id="slide1"
+          class="auth-radio"
+          checked
+        />
+        <input type="radio" name="slide" id="slide2" class="auth-radio" />
+        <input type="radio" name="slide" id="slide3" class="auth-radio" />
+        <div class="auth-slide auth-slide-1"></div>
+        <div class="auth-slide auth-slide-2"></div>
+        <div class="auth-slide auth-slide-3"></div>
+
+        <div class="auth-top">
+          <a href="../index.html" class="auth-back">Back to website &rarr;</a>
+        </div>
+
+        <div class="auth-bottom">
+          <p class="auth-tagline">Plan Your Trip,<br />Make Memories</p>
+          <div class="auth-dots">
+            <label for="slide1" aria-label="Picture 1"></label>
+            <label for="slide2" aria-label="Picture 2"></label>
+            <label for="slide3" aria-label="Picture 3"></label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right: login form -->
+      <section class="auth-form-side" id="login">
+        <h1>Welcome back</h1>
+        <p class="auth-sub">
+          Don't have an account? <a href="signup.html">Sign up</a>
+        </p>
+
+        <form action="../index.html" method="get">
+          <input
+            type="text"
+            name="username"
+            autocomplete="username"
+            placeholder="Username/Email"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            autocomplete="current-password"
+            placeholder="Enter your password"
+            required
+          />
+
+          <div class="auth-row">
+            <label class="auth-remember">
+              <input type="checkbox" name="remember" />
+              Remember me
+            </label>
+            <a href="reset-pw.html">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="auth-btn">Login</button>
+        </form>
+
+        <div class="auth-divider"><span>Or log in with</span></div>
+
+        <div class="auth-social-row">
+          <a href="#" class="auth-social">Google</a>
+          <a href="#" class="auth-social">Apple</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

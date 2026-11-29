@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan With Us - Profile</title>
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <link rel="stylesheet" href="../style/index.css" />
+    <link rel="stylesheet" href="../style/navbar.css" />
+    <link rel="stylesheet" href="../style/setting.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="../index.html" class="logo"><img src="../img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="../dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="../all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="../favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="../report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="../img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="profile.html" class="active"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="../Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="../Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="setting-page">
+      <!-- Profile picture -->
+      <div class="setting-avatar">
+        <img src="../img/pfp/pfp-removebg.png" alt="Your profile picture" />
+      </div>
+      <h1>Keo Veasna</h1>
+
+      <section class="setting-box">
+        <h2>Profile</h2>
+        <div class="plan-card setting-form profile-view">
+          <fieldset>
+            <legend>Basic info</legend>
+
+            <div class="row">
+              <div class="field">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" value="Keo Veasna" readonly />
+              </div>
+              <div class="field">
+                <label for="age">Age</label>
+                <input type="number" id="age" value="25" readonly />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="gender">Gender</label>
+                <select id="gender" disabled>
+                  <option value="Male" selected>Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                  <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="status">Status</label>
+                <select id="status" disabled>
+                  <option value="Single" selected>Single</option>
+                  <option value="In a relationship">In a relationship</option>
+                  <option value="Married">Married</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  value="keo.veasna@example.com"
+                  readonly
+                />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input
+                  type="text"
+                  id="phone"
+                  value="+855 10 123 456"
+                  readonly
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Where are you from?</legend>
+
+            <div class="field">
+              <label for="address">Address</label>
+              <input
+                type="text"
+                id="address"
+                value="Phnom Penh, Cambodia"
+                readonly
+              />
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>What type of places do you like?</legend>
+
+            <div class="chips">
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Beach"
+                  checked
+                />
+                <span>Beach</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Mountains"
+                />
+                <span>Mountains</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Temples-Culture"
+                  checked
+                />
+                <span>Temples &amp; Culture</span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" disabled name="interests" value="City" />
+                <span>City</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Food"
+                  checked
+                />
+                <span>Food</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Nature"
+                />
+                <span>Nature</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Adventure"
+                />
+                <span>Adventure</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Shopping"
+                />
+                <span>Shopping</span>
+              </label>
+              <label class="chip">
+                <input
+                  type="checkbox"
+                  disabled
+                  name="interests"
+                  value="Nightlife"
+                />
+                <span>Nightlife</span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label for="interests-other">Other (write your own)</label>
+              <input
+                type="text"
+                id="interests-other"
+                value="Waterfalls, old towns"
+                readonly
+              />
+            </div>
+          </fieldset>
+
+          <a href="setting.html#profile" class="btn-primary">Edit profile</a>
+        </div>
+      </section>
+
+      <!-- Previous destinations -->
+      <section class="setting-box">
+        <h2>Previous destinations</h2>
+        <div class="trip-grid">
+          <article class="trip-card">
+            <span class="trip-tag trip-tag-done">Completed</span>
+            <h3>Central Market</h3>
+            <p class="trip-meta">
+              Phnom Penh, Cambodia &middot; City &amp; Food
+            </p>
+            <p class="trip-date">14 Mar 2026 &ndash; 15 Mar 2026</p>
+            <form action="#" method="get" class="trip-experience">
+              <input type="hidden" name="trip" value="Central Market" />
+              <label for="exp-central-market">Share your experience</label>
+              <textarea
+                id="exp-central-market"
+                name="experience"
+                rows="3"
+                placeholder="How was this trip? What did you love?"
+              >
+Great street food and friendly people. Go in the morning, it is cooler and less crowded.</textarea
+              >
+              <div class="trip-actions">
+                <button type="submit" class="trip-link">
+                  Share experience
+                </button>
+                <a href="plan.html" class="trip-link">Plan again</a>
+              </div>
+            </form>
+          </article>
+
+          <article class="trip-card">
+            <span class="trip-tag trip-tag-done">Completed</span>
+            <h3>Kep</h3>
+            <p class="trip-meta">Kep, Cambodia &middot; Beach &amp; Food</p>
+            <p class="trip-date">20 Jun 2026 &ndash; 22 Jun 2026</p>
+            <form action="#" method="get" class="trip-experience">
+              <input type="hidden" name="trip" value="Kep" />
+              <label for="exp-kep">Share your experience</label>
+              <textarea
+                id="exp-kep"
+                name="experience"
+                rows="3"
+                placeholder="How was this trip? What did you love?"
+              ></textarea>
+              <div class="trip-actions">
+                <button type="submit" class="trip-link">
+                  Share experience
+                </button>
+                <a href="plan.html" class="trip-link">Plan again</a>
+              </div>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <!-- Next destination -->
+      <section class="setting-box">
+        <h2>Next destination</h2>
+        <article class="trip-card trip-next">
+          <div>
+            <span class="trip-tag">Upcoming</span>
+            <h3>Angkor Wat</h3>
+            <p class="trip-meta">
+              Siem Reap, Cambodia &middot; Temple &amp; Culture
+            </p>
+            <p class="trip-date">
+              10 Dec 2026 &ndash; 13 Dec 2026 &middot; 3 days
+            </p>
+          </div>
+          <a href="edit-desti.html" class="trip-link">Edit trip</a>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

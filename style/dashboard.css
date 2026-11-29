@@ -1,0 +1,444 @@
+/*
+  PURPOSE:
+  Styles for user authentication pages.
+
+  SECTIONS:
+  1. Reset password panel
+  2. Password reset success page
+  3. Login and signup page layout
+  4. Image slideshow
+  5. Login and signup forms
+  6. Responsive design
+
+  USED BY:
+  Dashboard/login.html
+  Dashboard/signup.html
+  Dashboard/reset-pw.html
+  Dashboard/reset-pw-success.html
+
+  LOAD ORDER:
+  Load after index.css.
+*/
+
+/* ---------- 1. Reset password Panel ---------- */
+
+section.reset-pw-panel,
+section.reset-success-panel {
+  background: var(--sky-gradient);
+  position: fixed;
+  inset: 0;
+  width: auto;
+  max-width: none;
+  min-height: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow-y: auto;
+}
+/* Card size */
+section.reset-pw-panel .form-card,
+section.reset-success-panel .form-card {
+  max-width: 480px;
+  padding: 44px 40px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+section.reset-pw-panel .form-card h2,
+section.reset-success-panel .form-card h2 {
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+section.reset-pw-panel .form-card p,
+section.reset-success-panel .form-card p {
+  font-size: 16px;
+}
+
+section.reset-pw-panel .form-card input {
+  padding: 14px 20px;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+section.reset-pw-panel .btn-primary,
+section.reset-success-panel .btn-primary {
+  padding: 14px;
+  font-size: 17px;
+}
+
+/* ---------- 2. Success page extras ---------- */
+.reset-success-panel .form-card p {
+  margin-bottom: 20px;
+}
+
+/* 3. Login and signup page layout */
+.auth-body {
+  --auth-field: #ffffff;
+  --auth-text: #1f2d3d;
+  --auth-muted: #5b6b7a;
+  --auth-link: #0b5ea8;
+  --auth-accent: var(--blue);
+  --auth-accent-hover: #0e72c9;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Full-screen card: fills the whole window */
+.auth-card {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 16px;
+  background: transparent;
+  color: var(--auth-text);
+}
+
+/* ----- Left: picture panel ----- */
+.auth-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 560px;
+  padding: 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  /* Shows if a picture is missing */
+  background: var(--sky-gradient);
+}
+
+/* Dark layer over the pictures so the text stays readable */
+.auth-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 20, 40, 0.1) 0%,
+    rgba(8, 20, 40, 0.75) 100%
+  );
+}
+
+/* ----- 4. Image slideshow ----- */
+.auth-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.auth-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.auth-slide-1 {
+  background-image: url(../img/login/landscape.jpg);
+}
+.auth-slide-2 {
+  background-image: url(../img/login/sea.jpg);
+}
+.auth-slide-3 {
+  background-image: url(../img/login/landscape2.jpg);
+}
+
+/* Show the picture that matches the checked radio */
+#slide1:checked ~ .auth-slide-1,
+#slide2:checked ~ .auth-slide-2,
+#slide3:checked ~ .auth-slide-3 {
+  opacity: 1;
+}
+
+.auth-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-back {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.auth-back:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.auth-bottom {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  text-align: center;
+}
+
+.auth-tagline {
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.auth-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+/* Each dot is a clickable label with a thin bar inside */
+.auth-dots label {
+  position: relative;
+  display: block;
+  width: 30px;
+  height: 16px;
+  cursor: pointer;
+  transition: width 0.3s;
+}
+
+.auth-dots label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.4);
+  transition: background 0.3s;
+}
+
+.auth-dots label:hover::before {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* The dot of the picture that is showing */
+#slide1:checked ~ .auth-bottom label[for="slide1"],
+#slide2:checked ~ .auth-bottom label[for="slide2"],
+#slide3:checked ~ .auth-bottom label[for="slide3"] {
+  width: 42px;
+}
+
+#slide1:checked ~ .auth-bottom label[for="slide1"]::before,
+#slide2:checked ~ .auth-bottom label[for="slide2"]::before,
+#slide3:checked ~ .auth-bottom label[for="slide3"]::before {
+  background: #ffffff;
+}
+
+/* Keyboard focus (arrow keys also switch pictures) */
+#slide1:focus-visible ~ .auth-bottom label[for="slide1"]::before,
+#slide2:focus-visible ~ .auth-bottom label[for="slide2"]::before,
+#slide3:focus-visible ~ .auth-bottom label[for="slide3"]::before {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+
+/* ----- 5. Login and signup forms ----- */
+.auth-form-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 32px;
+}
+
+.auth-form-side > * {
+  width: 100%;
+  max-width: 460px;
+  margin-inline: auto;
+}
+
+.auth-form-side h1 {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.auth-sub {
+  margin-bottom: 32px;
+  font-size: 15px;
+  color: var(--auth-muted);
+}
+
+.auth-sub a,
+.auth-row a {
+  color: var(--auth-link);
+}
+
+.auth-form-side input[type="text"],
+.auth-form-side input[type="email"],
+.auth-form-side input[type="password"] {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  background: var(--auth-field);
+  color: var(--auth-text);
+  border: 1px solid #c9d6df;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.auth-form-side input::placeholder {
+  color: #8793a3;
+}
+
+.auth-form-side input[type="text"]:focus,
+.auth-form-side input[type="email"]:focus,
+.auth-form-side input[type="password"]:focus {
+  border-color: var(--auth-link);
+  box-shadow: 0 0 0 3px rgba(11, 94, 168, 0.18);
+}
+
+/* First name + Last name side by side (signup.html) */
+.auth-name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.auth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0 24px;
+  font-size: 14px;
+}
+
+.auth-remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--auth-muted);
+  cursor: pointer;
+}
+
+.auth-remember input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--auth-link);
+}
+
+.auth-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background: var(--auth-accent);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.auth-btn:hover {
+  background: var(--auth-accent-hover);
+}
+
+.auth-btn:active {
+  transform: scale(0.99);
+}
+
+/* "Or log in with" line */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 28px auto 20px;
+  font-size: 13px;
+  color: var(--auth-muted);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(31, 45, 61, 0.2);
+}
+
+.auth-social-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.auth-social {
+  padding: 12px;
+  border: 1px solid rgba(31, 45, 61, 0.28);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #1f2d3d;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.auth-social:hover {
+  background: #ffffff;
+}
+
+/* ----- 6. Responsive design ----- */
+@media (max-width: 800px) {
+  .auth-card {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    min-height: 220px;
+  }
+
+  .auth-back {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .auth-tagline {
+    font-size: 22px;
+  }
+
+  .auth-dots {
+    margin-top: 16px;
+  }
+
+  .auth-form-side {
+    padding: 16px 8px;
+  }
+
+  .auth-form-side h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-name-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

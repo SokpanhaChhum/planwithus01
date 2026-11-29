@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo/plan2.png" />
+    <title>Explore Cambodia | MIREDIAN</title>
+
+    <!-- Bootstrap 5 (CSS only) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- MIREDIAN CSS -->
+    <link rel="stylesheet" href="style/details.css">
+    <link rel="stylesheet" href="style/navbar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="index.html" class="logo"><img src="img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="TopBar/plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="TopBar/about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="TopBar/profile.html"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="TopBar/setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container py-5" id="all-destinations">
+        <div class="text-center mb-5"><p>DISCOVER THE KINGDOM OF WONDER</p><h1>Explore Cambodia</h1><p>Discover the beauty, culture, history, and unforgettable destinations of Cambodia.</p></div>
+        <section class="text-center mb-4">
+            <h2>Explore All Destinations</h2>
+            <p>16 destinations in Cambodia</p>
+            <div class="country-nav"></div>
+        </section>
+        <section id="c-cambodia" class="mb-5 country-section">
+            
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/angkor%20wat%20temple.jpg" class="card-img-top" alt="Angkor Wat" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Angkor Wat</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Angkor Wat is a magnificent 12th-century temple complex in Siem Reap, Cambodia. Originally built as a Hindu temple dedicated to Vishnu, it later became an important Buddhist religious site. It is famous for its Khmer architecture, enormous stone galleries and beautiful carved decorations.</p>
+                    <p><strong>Category:</strong> Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="destinations/angkor-wat.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/bayon%20temple.jpg" class="card-img-top" alt="Bayon Temple" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bayon Temple</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Bayon Temple is a famous ancient temple located at the center of Angkor Thom in Siem Reap, Cambodia. It is best known for its enormous stone faces, impressive architecture and detailed carvings.</p>
+                    <p><strong>Category:</strong> Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="destinations/bayon-temple.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/ta%20prohm%20temple.jpg" class="card-img-top" alt="Ta Prohm Temple" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Ta Prohm Temple</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Ta Prohm Temple is a famous ancient temple in the Angkor Archaeological Park in Siem Reap, Cambodia. It is well known for its massive tree roots growing over ancient stone walls and structures.</p>
+                    <p><strong>Category:</strong> Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="destinations/ta-prohm-temple.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/preah%20vihear%20temple.jpg" class="card-img-top" alt="Preah Vihear Temple" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Preah Vihear Temple</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Preah Vihear Temple is an ancient Khmer Hindu temple located on the edge of the Dangrek Mountains in northern Cambodia. It is famous for its remarkable architecture, long stone pathways and breathtaking mountain views.</p>
+                    <p><strong>Category:</strong> Historical</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="destinations/preah-vihear-temple.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/koh%20ker.jpg" class="card-img-top" alt="Koh Ker Temple" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Koh Ker Temple</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Koh Ker is an ancient archaeological site in Preah Vihear Province, Cambodia. It is famous for its impressive seven-tiered pyramid temple, Prasat Thom, and its remarkable Khmer architecture.</p>
+                    <p><strong>Category:</strong> Historical</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="destinations/koh-ker-temple.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/royal%20palace.jpg" class="card-img-top" alt="Royal Palace" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Royal Palace</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">The Royal Palace is a famous landmark in Phnom Penh, Cambodia. It serves as the official residence of the Cambodian King and is admired for its beautiful Khmer architecture, golden roofs and royal gardens.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $45</p>
+                    <a href="destinations/royal-palace.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/kep.jpg" class="card-img-top" alt="Kep" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Kep</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Kep is a peaceful coastal destination in southern Cambodia, famous for its beautiful beaches, fresh seafood, scenic coastline and relaxed atmosphere. It is a popular place for visitors who want to enjoy nature and seaside activities.</p>
+                    <p><strong>Category:</strong> Coastal &amp; Nature</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="destinations/kep.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/kampot.jpg" class="card-img-top" alt="Kampot" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Kampot</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Kampot is a charming riverside town in southern Cambodia, known for its peaceful atmosphere, French colonial architecture, famous Kampot pepper and beautiful natural landscapes. It offers visitors a combination of cultural experiences, countryside adventures and relaxing riverside activities.</p>
+                    <p><strong>Category:</strong> Nature &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="destinations/kampot.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/tonle%20sap%20lake.jpg" class="card-img-top" alt="Tonlé Sap Lake" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Tonlé Sap Lake</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Tonlé Sap Lake is the largest freshwater lake in Southeast Asia and one of Cambodia&#x27;s most important natural resources. It is famous for its floating villages, rich biodiversity, fishing communities and unique seasonal changes in water levels.</p>
+                    <p><strong>Category:</strong> Nature &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="destinations/tonl-sap-lake.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/bokor%20national%20park.jpg" class="card-img-top" alt="Bokor National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bokor National Park</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Bokor National Park is a beautiful mountain destination in Kampot Province, Cambodia. It is known for its cool climate, green forests, scenic viewpoints, waterfalls and historical French colonial buildings. The park offers visitors a combination of natural beauty and cultural history.</p>
+                    <p><strong>Category:</strong> Nature &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="destinations/bokor-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/phnom%20kulen%20national%20park.jpg" class="card-img-top" alt="Phnom Kulen National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Phnom Kulen National Park</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Phnom Kulen National Park is a sacred mountain destination in Siem Reap Province, Cambodia. It is famous for its beautiful waterfalls, ancient Khmer religious sites, carved riverbed and lush tropical forests. The mountain is also closely connected to the history of the Khmer Empire.</p>
+                    <p><strong>Category:</strong> Nature &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="destinations/phnom-kulen-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/tuol%20sleng%20genocide%20museum.jpg" class="card-img-top" alt="Tuol Sleng Genocide Museum" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Tuol Sleng Genocide Museum</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Tuol Sleng Genocide Museum is one of Cambodia&#x27;s most important historical memorial sites, located in Phnom Penh. Formerly known as Security Prison 21 (S-21), it was used by the Khmer Rouge regime as a detention, interrogation and torture center between 1975 and 1979. Today, the museum preserves historical evidence, photographs, documents and personal stories of the victims. It serves as a place of remembrance, education and reflection, reminding visitors of the importance of peace, humanity and human rights.</p>
+                    <p><strong>Category:</strong> Historical &amp; Educational</p>
+                    <p><strong>Estimated Budget:</strong> $25</p>
+                    <a href="destinations/tuol-sleng-genocide-museum.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/bou%20sra%20waterfall.jpg" class="card-img-top" alt="Bou Sra Waterfall" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bou Sra Waterfall</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Bou Sra Waterfall is one of Cambodia&#x27;s most famous natural attractions, located in Mondulkiri Province. Surrounded by lush forests and beautiful highland scenery, the waterfall is known for its impressive two-level cascade and peaceful natural environment.</p>
+                    <p><strong>Category:</strong> Natural &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $55</p>
+                    <a href="destinations/bou-sra-waterfall.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/koh%20rong.jpg" class="card-img-top" alt="Koh Rong" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Koh Rong</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Koh Rong is one of Cambodia&#x27;s most famous tropical island destinations, located off the coast of Sihanoukville. Known for its white sandy beaches, turquoise waters, tropical forests, and peaceful coastal scenery, the island offers visitors opportunities for relaxation, adventure, and marine exploration. It is an ideal destination for travelers who want to experience Cambodia&#x27;s beautiful island environment.</p>
+                    <p><strong>Category:</strong> Island &amp; Natural</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="destinations/koh-rong.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/koh%20rong%20sanloem.jpg" class="card-img-top" alt="Koh Rong Sanloem" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Koh Rong Sanloem</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Koh Rong Sanloem is a beautiful tropical island located off the coast of Sihanoukville in southwestern Cambodia. Known for its peaceful beaches, clear turquoise waters, tropical forests, and relaxing atmosphere, the island is an ideal destination for visitors seeking a quieter coastal escape. Its natural scenery and laid-back environment make it one of Cambodia&#x27;s most attractive island destinations.</p>
+                    <p><strong>Category:</strong> Island &amp; Natural</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="destinations/koh-rong-sanloem.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="img/destination/central%20market.jpg" class="card-img-top" alt="Central Market (Phsar Thmey)" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Central Market (Phsar Thmey)</h5>
+                    <p class="text-muted">Cambodia</p>
+                    <p class="card-text">Central Market, locally known as Phsar Thmey, is one of Phnom Penh&#x27;s most famous landmarks. Recognized for its impressive yellow Art Deco architecture and large central dome, the market offers visitors a glimpse into Cambodian shopping culture, local products, and everyday life.</p>
+                    <p><strong>Category:</strong> Cultural &amp; Historical</p>
+                    <p><strong>Estimated Budget:</strong> $35</p>
+                    <a href="destinations/central-market-phsar-thmey.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+
+        <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-outline-primary">&larr; Back to Explore Destinations</a>
+        </div>
+    </main>
+
+<footer class="website-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h3 class="footer-brand">MIREDIAN</h3>
+                <p class="footer-description">Discover beautiful destinations, explore different cultures, and create unforgettable travel experiences with us.</p>
+                <p class="footer-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#popular">Destinations</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="report-issue.html">Report an Issue</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Explore Cambodia</h5>
+                <ul class="footer-links"><li><a href="destinations/angkor-wat.html">Angkor Wat</a></li><li><a href="destinations/bayon-temple.html">Bayon Temple</a></li><li><a href="destinations/koh-rong.html">Koh Rong</a></li><li><a href="destinations/kampot.html">Kampot</a></li></ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Contact Us</h5>
+                <ul class="footer-links footer-contact">
+                    <li><a href="tel:+85512345678"><img src="img/logo/call.jpg" alt="Phone">+855 12 345 678</a></li>
+                    <li><a href="mailto:planwithus@travel.com"><img src="img/logo/mail.jpg" alt="Email">planwithus@travel.com</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="img/logo/telegram.jpg" alt="Telegram"></a>
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="img/logo/fb.jpg" alt="Facebook"></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="img/logo/ig.jpg" alt="Instagram"></a>
+                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="img/logo/x.jpg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 Plan With Us. All Rights Reserved.</p></div>
+    </div>
+</footer>
+</body>
+</html>

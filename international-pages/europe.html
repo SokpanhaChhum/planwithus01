@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <title>Explore Europe | MIREDIAN</title>
+
+    <!-- Bootstrap 5 (CSS only) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- MIREDIAN CSS -->
+    <link rel="stylesheet" href="../style/details.css">
+    <link rel="stylesheet" href="../style/navbar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="../index.html" class="logo"><img src="../img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="../dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="../all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="../TopBar/plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="../favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="../TopBar/about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="../report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="../img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="../TopBar/profile.html"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="../TopBar/setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="../Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="../Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <p class="hero-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            <h1>Discover Europe</h1>
+            <p class="hero-description">Discover the beauty, culture, history, and unforgettable destinations of Europe.</p>
+            <a href="#all-destinations" class="hero-button">Explore Destinations</a>
+        </div>
+    </section>
+    <main class="container py-5" id="all-destinations">
+        
+        <section class="text-center mb-4">
+            <h2>Explore All Destinations</h2>
+            <p>15 destinations in Europe</p>
+            <div class="country-nav"><a href="#c-france" class="btn btn-outline-primary btn-sm">France</a><a href="#c-italy" class="btn btn-outline-primary btn-sm">Italy</a><a href="#c-switzerland" class="btn btn-outline-primary btn-sm">Switzerland</a></div>
+        </section>
+        <section id="c-france" class="mb-5 country-section">
+            <h3 class="mb-3">France <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/eiffel%20tower.jpg" class="card-img-top" alt="Eiffel Tower" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Eiffel Tower</h5>
+                    <p class="text-muted">France</p>
+                    <p class="card-text">The Eiffel Tower is one of the world&#x27;s most recognizable landmarks and a symbol of Paris, France. Famous for its impressive iron structure and breathtaking city views, it attracts millions of visitors from around the world every year.</p>
+                    <p><strong>Category:</strong> Architecture &amp; Historic Landmark</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/eiffel-tower.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/louvre%20museum.jpg" class="card-img-top" alt="Louvre Museum" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Louvre Museum</h5>
+                    <p class="text-muted">France</p>
+                    <p class="card-text">The Louvre Museum is one of the largest and most famous art museums in the world, located in the heart of Paris. Home to thousands of remarkable artworks and historical treasures, it is especially famous for the Mona Lisa and its iconic glass pyramid.</p>
+                    <p><strong>Category:</strong> Art, Culture &amp; History Museum</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/louvre-museum.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/palace%20of%20versailles.jpg" class="card-img-top" alt="Palace of Versailles" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Palace of Versailles</h5>
+                    <p class="text-muted">France</p>
+                    <p class="card-text">The Palace of Versailles is a magnificent royal residence located near Paris, France. Famous for its luxurious architecture, beautiful gardens, and rich royal history, it represents the grandeur of the French monarchy and is one of Europe&#x27;s most celebrated historical landmarks.</p>
+                    <p><strong>Category:</strong> Royal History &amp; Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/palace-of-versailles.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mont%20saint-michel.jpg" class="card-img-top" alt="Mont Saint-Michel" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Mont Saint-Michel</h5>
+                    <p class="text-muted">France</p>
+                    <p class="card-text">Mont Saint-Michel is a remarkable medieval island village in Normandy, famous for its magnificent abbey, narrow cobblestone streets, and dramatic tidal surroundings.</p>
+                    <p><strong>Category:</strong> Medieval Heritage &amp; Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/mont-saint-michel.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/french%20riviera.jpg" class="card-img-top" alt="French Riviera" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">French Riviera</h5>
+                    <p class="text-muted">France</p>
+                    <p class="card-text">The French Riviera, also known as the Côte d&#x27;Azur, is a beautiful Mediterranean coastline famous for its sunny beaches, charming seaside towns, luxury resorts, and vibrant cultural atmosphere.</p>
+                    <p><strong>Category:</strong> Coastal Tourism &amp; Luxury Travel</p>
+                    <p><strong>Estimated Budget:</strong> $120</p>
+                    <a href="../destinations/french-riviera.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-italy" class="mb-5 country-section">
+            <h3 class="mb-3">Italy <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/colosseum.jpg" class="card-img-top" alt="Colosseum" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Colosseum</h5>
+                    <p class="text-muted">Italy</p>
+                    <p class="card-text">The Colosseum is one of the world&#x27;s most famous ancient landmarks, located in Rome, Italy. This enormous Roman amphitheater once hosted gladiator battles, public spectacles, and entertainment for thousands of spectators.</p>
+                    <p><strong>Category:</strong> Ancient History &amp; Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/colosseum.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/grand%20canal.jpg" class="card-img-top" alt="Grand Canal" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Grand Canal</h5>
+                    <p class="text-muted">Italy</p>
+                    <p class="card-text">The Grand Canal is Venice&#x27;s most famous waterway, winding through the heart of the city. Lined with historic palaces, beautiful bridges, and colorful buildings, it offers visitors an unforgettable view of Venetian life and architecture.</p>
+                    <p><strong>Category:</strong> Historic Waterway &amp; Cultural Heritage</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/grand-canal.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/florence%20cathedral.jpg" class="card-img-top" alt="Florence Cathedral" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Florence Cathedral</h5>
+                    <p class="text-muted">Italy</p>
+                    <p class="card-text">Florence Cathedral, officially known as the Cathedral of Santa Maria del Fiore, is one of Italy&#x27;s most magnificent architectural landmarks. Famous for its enormous dome, colorful marble exterior, and impressive Renaissance design, it stands at the heart of Florence.</p>
+                    <p><strong>Category:</strong> Religious Heritage &amp; Renaissance Architecture</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/florence-cathedral.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/leaning%20tower%20of%20pisa.jpg" class="card-img-top" alt="Leaning Tower Of Pisa" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Leaning Tower Of Pisa</h5>
+                    <p class="text-muted">Italy</p>
+                    <p class="card-text">The Leaning Tower of Pisa is one of the world&#x27;s most recognizable architectural landmarks. Famous for its unintended tilt, this historic bell tower attracts visitors who come to admire its unique design and take playful photographs.</p>
+                    <p><strong>Category:</strong> Historic Architecture &amp; Cultural Heritage</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/leaning-tower-of-pisa.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/amalfi%20coast.jpg" class="card-img-top" alt="Amalfi Coast" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Amalfi Coast</h5>
+                    <p class="text-muted">Italy</p>
+                    <p class="card-text">The Amalfi Coast is a breathtaking coastal region in southern Italy, famous for its colorful villages, dramatic cliffs, turquoise waters, and beautiful Mediterranean scenery. Its charming seaside towns and winding coastal roads make it one of Italy&#x27;s most unforgettable destinations.</p>
+                    <p><strong>Category:</strong> Coastal Tourism &amp; Cultural Heritage</p>
+                    <p><strong>Estimated Budget:</strong> $130</p>
+                    <a href="../destinations/amalfi-coast.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-switzerland" class="mb-5 country-section">
+            <h3 class="mb-3">Switzerland <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-mountain">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/matterhorn.jpg" class="card-img-top" alt="Matterhorn" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Matterhorn</h5>
+                    <p class="text-muted">Switzerland</p>
+                    <p class="card-text">The Matterhorn is one of the most iconic mountains in the Swiss Alps, famous for its distinctive pyramid-shaped peak and breathtaking alpine scenery. It attracts visitors from around the world for mountain adventures, skiing, hiking, and spectacular photography.</p>
+                    <p><strong>Category:</strong> Mountain Tourism &amp; Alpine Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $150</p>
+                    <a href="../destinations/matterhorn.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/lake%20geneva.jpg" class="card-img-top" alt="Lake Geneva" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Lake Geneva</h5>
+                    <p class="text-muted">Switzerland</p>
+                    <p class="card-text">Lake Geneva, also known as Lac Léman, is one of Europe&#x27;s largest lakes, surrounded by beautiful Alpine scenery, charming lakeside towns, vineyards, and historic landmarks. Its peaceful waterfront atmosphere makes it a popular destination for sightseeing, boat trips, and outdoor activities.</p>
+                    <p><strong>Category:</strong> Lake Tourism &amp; Scenic Landscapes</p>
+                    <p><strong>Estimated Budget:</strong> $120</p>
+                    <a href="../destinations/lake-geneva.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-mountain">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/jungfraujoch.jpg" class="card-img-top" alt="Jungfraujoch" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Jungfraujoch</h5>
+                    <p class="text-muted">Switzerland</p>
+                    <p class="card-text">Jungfraujoch, famously known as the Top of Europe, is a spectacular mountain destination in the Swiss Alps. Located between the Jungfrau and Mönch mountains, it offers breathtaking snowy landscapes, glaciers, panoramic viewpoints, and unforgettable high-altitude experiences.</p>
+                    <p><strong>Category:</strong> Mountain Tourism &amp; Alpine Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $180</p>
+                    <a href="../destinations/jungfraujoch.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/chapel%20bridge.jpg" class="card-img-top" alt="Chapel Bridge" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Chapel Bridge</h5>
+                    <p class="text-muted">Switzerland</p>
+                    <p class="card-text">Chapel Bridge, known as Kapellbrücke, is one of Switzerland&#x27;s most famous historic landmarks. Located in the charming city of Lucerne, this beautiful covered wooden bridge crosses the Reuss River and features a distinctive stone water tower. Its historic architecture and picturesque surroundings make it a must-visit destination.</p>
+                    <p><strong>Category:</strong> Historic Landmarks &amp; Cultural Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/chapel-bridge.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-mountain cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/lauterbrunnen%20valley.jpg" class="card-img-top" alt="Lauterbrunnen Valley" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Lauterbrunnen Valley</h5>
+                    <p class="text-muted">Switzerland</p>
+                    <p class="card-text">Lauterbrunnen Valley is one of Switzerland&#x27;s most breathtaking natural destinations, famous for its dramatic cliffs, green meadows, traditional mountain villages, and spectacular waterfalls. Surrounded by the Swiss Alps, this peaceful valley offers unforgettable scenery and outdoor adventures.</p>
+                    <p><strong>Category:</strong> Nature Tourism &amp; Alpine Landscapes</p>
+                    <p><strong>Estimated Budget:</strong> $140</p>
+                    <a href="../destinations/lauterbrunnen-valley.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+
+        <div class="text-center mt-5">
+            <a href="../index.html" class="btn btn-outline-primary">&larr; Back to Explore Destinations</a>
+        </div>
+    </main>
+
+<footer class="website-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h3 class="footer-brand">MIREDIAN</h3>
+                <p class="footer-description">Discover beautiful destinations, explore different cultures, and create unforgettable travel experiences with us.</p>
+                <p class="footer-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../index.html#popular">Destinations</a></li>
+                    <li><a href="../dashboard.html">Dashboard</a></li>
+                    <li><a href="../report-issue.html">Report an Issue</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Explore Cambodia</h5>
+                <ul class="footer-links"><li><a href="../destinations/angkor-wat.html">Angkor Wat</a></li><li><a href="../destinations/bayon-temple.html">Bayon Temple</a></li><li><a href="../destinations/koh-rong.html">Koh Rong</a></li><li><a href="../destinations/kampot.html">Kampot</a></li></ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Contact Us</h5>
+                <ul class="footer-links footer-contact">
+                    <li><a href="tel:+85512345678"><img src="../img/logo/call.jpg" alt="Phone">+855 12 345 678</a></li>
+                    <li><a href="mailto:planwithus@travel.com"><img src="../img/logo/mail.jpg" alt="Email">planwithus@travel.com</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="../img/logo/telegram.jpg" alt="Telegram"></a>
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="../img/logo/fb.jpg" alt="Facebook"></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../img/logo/ig.jpg" alt="Instagram"></a>
+                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../img/logo/x.jpg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 Plan With Us. All Rights Reserved.</p></div>
+    </div>
+</footer>
+</body>
+</html>

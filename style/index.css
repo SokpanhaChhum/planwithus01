@@ -1,0 +1,543 @@
+/*
+  PURPOSE:
+  Main stylesheet for the website.
+
+  SECTIONS:
+  1. Reset and CSS variables
+  2. Home page
+  3. Shared page wrappers and panels
+  4. Form cards
+  5. Input fields
+  6. Buttons
+  7. Text links
+  8. Plan your trip form
+  9. Responsive design
+
+  USED BY:
+  index.html, TopBar pages, and Dashboard pages.
+
+  LOAD ORDER:
+  Load this file first because it contains shared styles.
+*/
+
+/* ---------- 1. Reset & variables ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #0b5ea8;
+  --blue-dark: #084a86;
+  --light-bg: #e8f6f3;
+  --text: #1f2d3d;
+  --muted: #5b6b7a;
+  --border: #c9d6df;
+  --sky-gradient: linear-gradient(
+    180deg,
+    #87ceeb 0%,
+    #b9e3f5 35%,
+    #e6f4fa 70%,
+    #ffffff 100%
+  );
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--sky-gradient);
+  min-height: 100vh;
+}
+a {
+  color: var(--blue);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- 2. Home page (index.html) ---------- */
+
+/* Recommendation slideshow (pure CSS, same idea as the login page) */
+.rec-slider {
+  position: relative;
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--blue);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.rec-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rec-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.rec-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Dark layer so the white text stays readable */
+.rec-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 20, 40, 0.55) 0%,
+    rgba(8, 20, 40, 0.05) 40%,
+    rgba(8, 20, 40, 0.7) 100%
+  );
+}
+
+.rec-slide figcaption {
+  position: absolute;
+  z-index: 2;
+  left: 28px;
+  bottom: 24px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Show the picture that matches the checked radio */
+#rec1:checked ~ .rec-slide-1,
+#rec2:checked ~ .rec-slide-2,
+#rec3:checked ~ .rec-slide-3 {
+  opacity: 1;
+}
+
+/* "Recommendations" title, top left of the slide */
+.rec-title {
+  position: absolute;
+  z-index: 3;
+  top: 22px;
+  left: 28px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+}
+
+.rec-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: #ffffff;
+}
+
+/* Clickable bars, bottom right */
+.rec-dots {
+  position: absolute;
+  z-index: 3;
+  right: 28px;
+  bottom: 28px;
+  display: flex;
+  gap: 10px;
+}
+
+.rec-dots label {
+  position: relative;
+  display: block;
+  width: 30px;
+  height: 16px;
+  cursor: pointer;
+  transition: width 0.3s;
+}
+
+.rec-dots label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.5);
+  transition: background 0.3s;
+}
+
+.rec-dots label:hover::before {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* The bar of the picture that is showing */
+#rec1:checked ~ .rec-dots label[for="rec1"],
+#rec2:checked ~ .rec-dots label[for="rec2"],
+#rec3:checked ~ .rec-dots label[for="rec3"] {
+  width: 42px;
+}
+
+#rec1:checked ~ .rec-dots label[for="rec1"]::before,
+#rec2:checked ~ .rec-dots label[for="rec2"]::before,
+#rec3:checked ~ .rec-dots label[for="rec3"]::before {
+  background: #ffffff;
+}
+
+#rec1:focus-visible ~ .rec-dots label[for="rec1"]::before,
+#rec2:focus-visible ~ .rec-dots label[for="rec2"]::before,
+#rec3:focus-visible ~ .rec-dots label[for="rec3"]::before {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+
+.search-box {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.recommend .container {
+  max-width: 1320px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.search-box .form-label {
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.search-box .btn-primary {
+  margin-top: 0;
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+/* ---------- 3. Page wrappers and panels (shared) ---------- */
+
+.main-page,
+.reset-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.main-panel,
+.reset-success-panel {
+  width: 100%;
+  max-width: 900px;
+  min-height: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- 4. Form card (white box) ---------- */
+.form-card {
+  width: 100%;
+  max-width: 320px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.form-card h2 {
+  font-size: 22px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.form-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- 5. Inputs ---------- */
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="password"] {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.form-card input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(11, 94, 168, 0.15);
+}
+
+/* ---------- 6. Buttons (<button> and <a class="btn-primary">) ---------- */
+.btn-primary {
+  display: block;
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 20px;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* ---------- 7. Text link under the forms ---------- */
+.switch-login-signup {
+  margin-top: 10px;
+}
+
+.switch-login-signup a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.switch-login-signup a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 8. Plan page (TopBar/plan.html) ---------- */
+
+/* Sky-blue panel, full screen */
+.main-page:has(.plan-panel) {
+  padding: 0;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.plan-panel {
+  max-width: none;
+  min-height: calc(100vh - 68px);
+  padding: 40px 20px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Wide white card, left-aligned content */
+.form-card.plan-card {
+  max-width: 1280px;
+  padding: 40px 48px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.plan-card h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.plan-intro {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* Sections (fieldset + legend) */
+.plan-card fieldset {
+  border: none;
+  min-width: 0;
+  margin-bottom: 18px;
+}
+
+.plan-card legend {
+  padding: 0 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+/* Labels and fields */
+.plan-card .field {
+  margin-bottom: 12px;
+}
+
+.plan-card label {
+  display: block;
+  margin: 0 0 6px 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.plan-card .field input[type="text"],
+.plan-card .field input[type="email"],
+.plan-card .field input[type="password"],
+.plan-card .field input[type="date"],
+.plan-card .field input[type="number"],
+.plan-card .field select,
+.plan-card .field textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 0;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  color: var(--text);
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.plan-card .field textarea {
+  min-height: 100px;
+  border-radius: 16px;
+  resize: vertical;
+}
+
+.plan-card .field input:focus,
+.plan-card .field select:focus,
+.plan-card .field textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(11, 94, 168, 0.15);
+}
+
+/* Two fields side by side */
+.plan-card .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Clickable chips (radio + checkbox) */
+.plan-card .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plan-card .chip {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Hide the real radio/checkbox, style the text next to it */
+.plan-card .chip input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.plan-card .chip span {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.plan-card .chip:hover span {
+  border-color: var(--blue);
+}
+
+.plan-card .chip input:checked + span {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.plan-card .chip input:focus-visible + span {
+  box-shadow: 0 0 0 3px rgba(11, 94, 168, 0.25);
+}
+
+/* ---------- 9. Responsive (tablet / phone) ---------- */
+@media (max-width: 600px) {
+  .rec-slider {
+    height: 260px;
+  }
+
+  .rec-title {
+    top: 14px;
+    left: 16px;
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+
+  .rec-title::after {
+    width: 40px;
+    height: 3px;
+    margin-top: 6px;
+  }
+
+  .rec-slide figcaption {
+    left: 16px;
+    bottom: 42px;
+    font-size: 17px;
+  }
+
+  .rec-dots {
+    left: 16px;
+    right: auto;
+    bottom: 16px;
+  }
+
+  .main-panel,
+  .reset-success-panel {
+    padding: 20px 12px;
+    min-height: 460px;
+  }
+
+  .form-card {
+    padding: 24px 18px;
+  }
+
+  .plan-card .row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-card.plan-card {
+    padding: 24px 18px;
+  }
+}

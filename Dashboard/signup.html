@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan With Us - Sign Up</title>
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <link rel="stylesheet" href="../style/index.css" />
+    <link rel="stylesheet" href="../style/dashboard.css" />
+  </head>
+  <body class="auth-body">
+    <main class="auth-card">
+      <!-- Left: picture panel -->
+      <aside class="auth-visual">
+        <!-- Slideshow -->
+        <input
+          type="radio"
+          name="slide"
+          id="slide1"
+          class="auth-radio"
+          checked
+        />
+        <input type="radio" name="slide" id="slide2" class="auth-radio" />
+        <input type="radio" name="slide" id="slide3" class="auth-radio" />
+        <div class="auth-slide auth-slide-1"></div>
+        <div class="auth-slide auth-slide-2"></div>
+        <div class="auth-slide auth-slide-3"></div>
+
+        <div class="auth-top">
+          <a href="../index.html" class="auth-back">Back to website &rarr;</a>
+        </div>
+
+        <div class="auth-bottom">
+          <p class="auth-tagline">Your Next Adventure<br />Starts Here</p>
+          <div class="auth-dots">
+            <label for="slide1" aria-label="Picture 1"></label>
+            <label for="slide2" aria-label="Picture 2"></label>
+            <label for="slide3" aria-label="Picture 3"></label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right: sign up form -->
+      <section class="auth-form-side" id="signup">
+        <h1>Create an account</h1>
+        <p class="auth-sub">
+          Already have an account? <a href="login.html">Log in</a>
+        </p>
+
+        <form action="../index.html" method="get">
+          <div class="auth-name-row">
+            <input
+              type="text"
+              name="first-name"
+              autocomplete="given-name"
+              placeholder="First name"
+              required
+            />
+            <input
+              type="text"
+              name="last-name"
+              autocomplete="family-name"
+              placeholder="Last name"
+              required
+            />
+          </div>
+          <input
+            type="email"
+            name="email"
+            autocomplete="email"
+            placeholder="Email"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            autocomplete="new-password"
+            placeholder="Enter your password"
+            required
+          />
+
+          <div class="auth-row">
+            <label class="auth-remember">
+              <input type="checkbox" name="terms" required />
+              I agree to the Terms &amp; Conditions
+            </label>
+          </div>
+
+          <button type="submit" class="auth-btn">Create account</button>
+        </form>
+
+        <div class="auth-divider"><span>Or register with</span></div>
+
+        <div class="auth-social-row">
+          <a href="#" class="auth-social">Google</a>
+          <a href="#" class="auth-social">Apple</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

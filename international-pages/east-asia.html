@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../img/logo/plan2.png" />
+    <title>Explore East Asia | MIREDIAN</title>
+
+    <!-- Bootstrap 5 (CSS only) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- MIREDIAN CSS -->
+    <link rel="stylesheet" href="../style/details.css">
+    <link rel="stylesheet" href="../style/navbar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu" autocomplete="off" />
+        <label for="nav-toggle" class="menu-btn">&#9776;</label>
+        <label for="nav-toggle" class="menu-overlay"></label>
+        <a href="../index.html" class="logo"><img src="../img/logo/plan1.png" alt="Plan With Us" /></a>
+        <ul class="nav-links">
+          <li class="menu-head">
+            <label for="nav-toggle" class="menu-close">&#10005;</label>
+            <span class="menu-title">Plan With Us</span>
+          </li>
+          <li class="menu-only"><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#8962;</span>Home</a></li>
+          <li><a href="../dashboard.html"><span class="nav-icon" aria-hidden="true">&#9638;</span>Dashboard</a></li>
+          <li><a href="../all-destinations.html"><span class="nav-icon" aria-hidden="true">&#8982;</span>Explore Destinations</a></li>
+          <li><a href="../TopBar/plan.html"><span class="nav-icon" aria-hidden="true">&#9998;</span>Plan Your Trip</a></li>
+          <li><a href="../favorites.html"><span class="nav-icon" aria-hidden="true">&#9825;</span>Favorites</a></li>
+          <li><a href="../TopBar/about.html"><span class="nav-icon" aria-hidden="true">&#9432;</span>About Us</a></li>
+          <li><a href="../report-issue.html"><span class="nav-icon" aria-hidden="true">!</span>Report an Issue</a></li>
+          <li class="profile-menu" tabindex="0">
+            <span class="profile-icon" role="button" aria-label="Account menu">
+              <img src="../img/pfp/pfp-removebg.png" alt="Profile Icon" />
+            </span>
+            <ul class="dropdown">
+              <li><a href="../TopBar/profile.html"><span class="nav-icon" aria-hidden="true">&#9786;</span>Profile</a></li>
+              <li><a href="../TopBar/setting.html"><span class="nav-icon" aria-hidden="true">&#9881;</span>Settings</a></li>
+              <li class="divider"></li>
+              <li><a href="../Dashboard/login.html"><span class="nav-icon" aria-hidden="true">&#8594;</span>Login</a></li>
+              <li><a href="../Dashboard/signup.html"><span class="nav-icon" aria-hidden="true">&#43;</span>Sign Up</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <p class="hero-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            <h1>Discover East Asia</h1>
+            <p class="hero-description">Discover the beauty, culture, history, and unforgettable destinations of East Asia.</p>
+            <a href="#all-destinations" class="hero-button">Explore Destinations</a>
+        </div>
+    </section>
+    <main class="container py-5" id="all-destinations">
+        
+        <section class="text-center mb-4">
+            <h2>Explore All Destinations</h2>
+            <p>25 destinations in East Asia</p>
+            <div class="country-nav"><a href="#c-china" class="btn btn-outline-primary btn-sm">China</a><a href="#c-japan" class="btn btn-outline-primary btn-sm">Japan</a><a href="#c-mongolia" class="btn btn-outline-primary btn-sm">Mongolia</a><a href="#c-south-korea" class="btn btn-outline-primary btn-sm">South Korea</a><a href="#c-taiwan" class="btn btn-outline-primary btn-sm">Taiwan</a></div>
+        </section>
+        <section id="c-china" class="mb-5 country-section">
+            <h3 class="mb-3">China <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/great%20wall%20of%20china.jpg" class="card-img-top" alt="Great Wall of China" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Great Wall of China</h5>
+                    <p class="text-muted">China</p>
+                    <p class="card-text">The Great Wall of China is one of the world&#x27;s most famous historical landmarks and a remarkable symbol of Chinese civilization. Stretching across mountains, valleys, and landscapes, this ancient defensive structure represents China&#x27;s long history, architectural achievements, and cultural heritage. Visitors can explore restored sections, enjoy breathtaking scenery, and discover the stories behind one of humanity&#x27;s greatest engineering accomplishments.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/great-wall-of-china.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/forbidden%20city.jpg" class="card-img-top" alt="Forbidden City" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Forbidden City</h5>
+                    <p class="text-muted">China</p>
+                    <p class="card-text">The Forbidden City is a magnificent imperial palace complex located in the heart of Beijing, China. Known for its traditional Chinese architecture, golden roofs, red walls, and beautiful courtyards, it served as the home of Chinese emperors for nearly 500 years. Today, it is one of China&#x27;s most important cultural attractions and houses the Palace Museum, where visitors can explore the country&#x27;s imperial history and artistic treasures.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/forbidden-city.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/zhangjiajie%20national%20forest%20park.jpg" class="card-img-top" alt="Zhangjiajie National Forest Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Zhangjiajie National Forest Park</h5>
+                    <p class="text-muted">China</p>
+                    <p class="card-text">Zhangjiajie National Forest Park is a spectacular natural destination in Hunan Province, China, famous for its towering sandstone pillars, misty mountains, and lush forests. Its extraordinary landscapes inspired the floating mountains in the movie Avatar. Visitors can explore scenic walking trails, ride mountain cable cars, and enjoy breathtaking views of one of China&#x27;s most beautiful natural environments.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/zhangjiajie-national-forest-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/li%20river.jpg" class="card-img-top" alt="Li River" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Li River</h5>
+                    <p class="text-muted">China</p>
+                    <p class="card-text">The Li River is one of China&#x27;s most beautiful natural attractions, famous for its peaceful waters, dramatic limestone mountains, and picturesque countryside. Flowing through Guilin and Yangshuo in Guangxi Province, the river offers unforgettable scenery that has inspired Chinese paintings, poetry, and photography for centuries. Visitors can enjoy river cruises, bamboo rafting, and charming riverside villages.</p>
+                    <p><strong>Category:</strong> Nature &amp; Scenic Landscapes</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/li-river.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/the%20bund.jpg" class="card-img-top" alt="The Bund" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">The Bund</h5>
+                    <p class="text-muted">China</p>
+                    <p class="card-text">The Bund is one of Shanghai&#x27;s most famous waterfront attractions, offering beautiful views of historic European-style buildings and the modern skyline across the Huangpu River. This iconic riverside promenade combines Shanghai&#x27;s architectural heritage with its modern city atmosphere. Visitors can enjoy scenic walks, admire impressive landmarks, explore nearby shopping streets, and experience the city&#x27;s vibrant lifestyle.</p>
+                    <p><strong>Category:</strong> Urban &amp; Historical Landmark</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/the-bund.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-japan" class="mb-5 country-section">
+            <h3 class="mb-3">Japan <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-mountain cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/mount%20fuji.jpg" class="card-img-top" alt="Mount Fuji" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Mount Fuji</h5>
+                    <p class="text-muted">Japan</p>
+                    <p class="card-text">Mount Fuji is Japan&#x27;s highest and most iconic mountain, famous for its nearly symmetrical volcanic shape and snow-covered summit. Located between Yamanashi and Shizuoka Prefectures, it is admired for its natural beauty, cultural significance, and breathtaking scenery. Visitors can enjoy mountain views, explore nearby lakes, experience traditional villages, and climb the mountain during the official climbing season.</p>
+                    <p><strong>Category:</strong> Nature &amp; Mountain Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/mount-fuji.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/fushimi%20inari%20shrine.jpg" class="card-img-top" alt="Fushimi Inari Shrine" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Fushimi Inari Shrine</h5>
+                    <p class="text-muted">Japan</p>
+                    <p class="card-text">Fushimi Inari Shrine is one of Japan&#x27;s most famous Shinto shrines, located in Kyoto. It is especially known for thousands of bright red torii gates that form beautiful pathways through the forested mountain. Dedicated to Inari, the Shinto deity associated with rice, agriculture, and prosperity, the shrine offers visitors a memorable cultural and spiritual experience.</p>
+                    <p><strong>Category:</strong> Culture &amp; Religious Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $45</p>
+                    <a href="../destinations/fushimi-inari-shrine.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/shibuya%20crossing.jpg" class="card-img-top" alt="Shibuya Crossing" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Shibuya Crossing</h5>
+                    <p class="text-muted">Japan</p>
+                    <p class="card-text">Shibuya Crossing is one of the world&#x27;s most famous pedestrian intersections, located in the heart of Tokyo, Japan. Known for its busy streets, colorful digital screens, and energetic atmosphere, the crossing attracts visitors from around the world. It represents modern Japanese city life and offers an exciting experience surrounded by shopping centers, restaurants, entertainment, and fashionable streets.</p>
+                    <p><strong>Category:</strong> City &amp; Urban Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/shibuya-crossing.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/osaka%20castle.jpg" class="card-img-top" alt="Osaka Castle" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Osaka Castle</h5>
+                    <p class="text-muted">Japan</p>
+                    <p class="card-text">Osaka Castle is one of Japan&#x27;s most famous historical landmarks, located in Osaka. Surrounded by beautiful stone walls, moats, gardens, and seasonal flowers, the castle is admired for its traditional Japanese architecture and historical importance. Visitors can explore the castle museum, learn about Japan&#x27;s samurai history, and enjoy beautiful views of the surrounding city.</p>
+                    <p><strong>Category:</strong> History &amp; Cultural Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/osaka-castle.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/nara%20park.jpg" class="card-img-top" alt="Nara Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Nara Park</h5>
+                    <p class="text-muted">Japan</p>
+                    <p class="card-text">Nara Park is a famous public park in Nara, Japan, known for its beautiful natural surroundings, historic temples, and hundreds of freely roaming deer. Visitors can enjoy peaceful walking paths, interact with the friendly deer, and explore important cultural landmarks. The park offers a unique combination of Japanese history, wildlife, and traditional scenery.</p>
+                    <p><strong>Category:</strong> Nature &amp; Cultural Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $55</p>
+                    <a href="../destinations/nara-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-mongolia" class="mb-5 country-section">
+            <h3 class="mb-3">Mongolia <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/gobi%20desert.jpg" class="card-img-top" alt="Gobi Desert" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Gobi Desert</h5>
+                    <p class="text-muted">Mongolia</p>
+                    <p class="card-text">The Gobi Desert is one of the largest deserts in Asia, stretching across southern Mongolia and northern China. Famous for its vast landscapes, dramatic sand dunes, rocky mountains, and unique wildlife, it offers visitors an unforgettable adventure. Travelers can explore traditional nomadic culture, ride camels, discover ancient fossils, and experience the peaceful beauty of the Mongolian wilderness.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $120</p>
+                    <a href="../destinations/gobi-desert.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/genghis%20khan%20statue%20complex.jpg" class="card-img-top" alt="Genghis Khan Statue Complex" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Genghis Khan Statue Complex</h5>
+                    <p class="text-muted">Mongolia</p>
+                    <p class="card-text">The Genghis Khan Statue Complex is a famous historical and cultural attraction located near Ulaanbaatar, Mongolia. It features an enormous stainless-steel equestrian statue of Genghis Khan, one of the most influential leaders in world history. Visitors can explore the complex, learn about the Mongol Empire, and enjoy panoramic views of the surrounding countryside.</p>
+                    <p><strong>Category:</strong> History &amp; Cultural Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $70</p>
+                    <a href="../destinations/genghis-khan-statue-complex.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/terelj%20national%20park.jpg" class="card-img-top" alt="Terelj National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Terelj National Park</h5>
+                    <p class="text-muted">Mongolia</p>
+                    <p class="card-text">Terelj National Park is one of Mongolia&#x27;s most beautiful natural destinations, located northeast of Ulaanbaatar. Famous for its green valleys, dramatic granite rock formations, forests, and open grasslands, the park offers visitors opportunities for hiking, horseback riding, camping, and experiencing traditional Mongolian nomadic culture. Its peaceful landscapes make it a popular destination for nature lovers and adventure travelers.</p>
+                    <p><strong>Category:</strong> Nature &amp; Adventure Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $100</p>
+                    <a href="../destinations/terelj-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/khuvsgul%20lake.jpg" class="card-img-top" alt="Khuvsgul Lake" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Khuvsgul Lake</h5>
+                    <p class="text-muted">Mongolia</p>
+                    <p class="card-text">Khuvsgul Lake is one of Mongolia&#x27;s largest and most beautiful freshwater lakes, located in the northern part of the country near the Russian border. Surrounded by forests, mountains, and peaceful wilderness, the lake is famous for its clear blue water and breathtaking natural scenery. Visitors can enjoy boating, hiking, horseback riding, and discovering the traditional lifestyle of local communities.</p>
+                    <p><strong>Category:</strong> Nature &amp; Eco-Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $110</p>
+                    <a href="../destinations/khuvsgul-lake.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/erdene%20zuu%20monastery.jpg" class="card-img-top" alt="Erdene Zuu Monastery" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Erdene Zuu Monastery</h5>
+                    <p class="text-muted">Mongolia</p>
+                    <p class="card-text">Erdene Zuu Monastery is one of Mongolia&#x27;s oldest surviving Buddhist monasteries, located near the ancient city of Karakorum. Surrounded by impressive white stupas and traditional walls, the monastery is an important destination for understanding Mongolian Buddhism, architecture, and history. Visitors can explore its temples, discover religious artifacts, and experience the peaceful atmosphere of this historic site.</p>
+                    <p><strong>Category:</strong> History &amp; Religious Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $65</p>
+                    <a href="../destinations/erdene-zuu-monastery.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-south-korea" class="mb-5 country-section">
+            <h3 class="mb-3">South Korea <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/gyeongbokgung%20palace.jpg" class="card-img-top" alt="Gyeongbokgung Palace" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Gyeongbokgung Palace</h5>
+                    <p class="text-muted">South Korea</p>
+                    <p class="card-text">Gyeongbokgung Palace is one of South Korea&#x27;s most famous historical landmarks, located in the heart of Seoul. Built during the Joseon Dynasty, the palace features traditional Korean architecture, beautiful courtyards, impressive gates, and peaceful gardens. Visitors can explore the royal residence, learn about Korean history, and experience the country&#x27;s traditional cultural heritage.</p>
+                    <p><strong>Category:</strong> Historical &amp; Cultural</p>
+                    <p><strong>Estimated Budget:</strong> $55</p>
+                    <a href="../destinations/gyeongbokgung-palace.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/n%20seoul%20tower.jpg" class="card-img-top" alt="N Seoul Tower" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">N Seoul Tower</h5>
+                    <p class="text-muted">South Korea</p>
+                    <p class="card-text">N Seoul Tower is one of South Korea&#x27;s most recognizable landmarks, standing on Namsan Mountain in the heart of Seoul. Famous for its panoramic city views, romantic atmosphere, and colorful nighttime lighting, the tower attracts visitors from around the world. Visitors can enjoy observation decks, restaurants, cultural attractions, and beautiful views of Seoul&#x27;s skyline.</p>
+                    <p><strong>Category:</strong> City Views &amp; Entertainment</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/n-seoul-tower.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/jeju%20island.jpg" class="card-img-top" alt="Jeju Island" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Jeju Island</h5>
+                    <p class="text-muted">South Korea</p>
+                    <p class="card-text">Jeju Island is a beautiful volcanic island located off the southern coast of South Korea. Famous for its dramatic coastlines, waterfalls, volcanic landscapes, beaches, and peaceful countryside, Jeju offers a wonderful escape for nature lovers and adventure seekers. Visitors can explore scenic hiking trails, discover traditional villages, enjoy fresh seafood, and experience the island&#x27;s unique natural beauty and local culture.</p>
+                    <p><strong>Category:</strong> Nature &amp; Island Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $80</p>
+                    <a href="../destinations/jeju-island.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-beach">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/haeundae%20beach.jpg" class="card-img-top" alt="Haeundae Beach" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Haeundae Beach</h5>
+                    <p class="text-muted">South Korea</p>
+                    <p class="card-text">Haeundae Beach is one of South Korea&#x27;s most famous coastal destinations, located in the lively city of Busan. Known for its wide sandy shoreline, clear ocean views, and modern city skyline, the beach attracts visitors throughout the year. Visitors can relax by the sea, enjoy water activities during the summer, explore nearby attractions, and experience Busan&#x27;s vibrant coastal lifestyle.</p>
+                    <p><strong>Category:</strong> Beach &amp; Coastal Tourism</p>
+                    <p><strong>Estimated Budget:</strong> $60</p>
+                    <a href="../destinations/haeundae-beach.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-historical cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/bukchon%20hanok%20village.jpg" class="card-img-top" alt="Bukchon Hanok Village" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Bukchon Hanok Village</h5>
+                    <p class="text-muted">South Korea</p>
+                    <p class="card-text">Bukchon Hanok Village is a charming traditional neighborhood located in central Seoul, South Korea. Famous for its beautifully preserved Korean houses known as hanok, the village offers visitors a glimpse into traditional Korean architecture and everyday life. Surrounded by historic streets, cultural centers, and scenic viewpoints, it is a wonderful place to experience the country&#x27;s heritage while exploring the modern city.</p>
+                    <p><strong>Category:</strong> Traditional Culture &amp; Heritage</p>
+                    <p><strong>Estimated Budget:</strong> $45</p>
+                    <a href="../destinations/bukchon-hanok-village.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+        <section id="c-taiwan" class="mb-5 country-section">
+            <h3 class="mb-3">Taiwan <small class="text-muted fs-6">(5)</small></h3>
+            <div class="row g-4">
+        <div class="destination-slide col-lg-4 col-md-6 is-featured cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/taipei%20101.jpg" class="card-img-top" alt="Taipei 101" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="badge bg-warning text-dark mb-2 align-self-start">Featured Destination</span>
+                    <h5 class="card-title">Taipei 101</h5>
+                    <p class="text-muted">Taiwan</p>
+                    <p class="card-text">Taipei 101 is one of Taiwan&#x27;s most famous landmarks and was once the tallest building in the world. Located in the heart of Taipei, this impressive skyscraper combines modern architecture, shopping, dining, and breathtaking city views.</p>
+                    <p><strong>Category:</strong> Modern Architecture &amp; City Landmark</p>
+                    <p><strong>Estimated Budget:</strong> $75</p>
+                    <a href="../destinations/taipei-101.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-cultural">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/jiufen%20old%20street.jpg" class="card-img-top" alt="Jiufen Old Street" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Jiufen Old Street</h5>
+                    <p class="text-muted">Taiwan</p>
+                    <p class="card-text">Jiufen Old Street is a charming mountain town in northern Taiwan, famous for its narrow alleyways, traditional teahouses, glowing red lanterns, and beautiful hillside scenery. Visitors can explore local shops, taste traditional Taiwanese snacks, and experience the town&#x27;s unique atmosphere.</p>
+                    <p><strong>Category:</strong> Culture &amp; Traditional Streets</p>
+                    <p><strong>Estimated Budget:</strong> $55</p>
+                    <a href="../destinations/jiufen-old-street.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/sun%20moon%20lake.jpg" class="card-img-top" alt="Sun Moon Lake" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Sun Moon Lake</h5>
+                    <p class="text-muted">Taiwan</p>
+                    <p class="card-text">Sun Moon Lake is one of Taiwan&#x27;s most famous natural attractions, surrounded by green mountains, peaceful forests, and beautiful traditional villages. Visitors can enjoy boat rides, cycling, scenic viewpoints, and cultural experiences around this stunning freshwater lake.</p>
+                    <p><strong>Category:</strong> Nature &amp; Scenic Lake</p>
+                    <p><strong>Estimated Budget:</strong> $85</p>
+                    <a href="../destinations/sun-moon-lake.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-mountain cat-nature">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/taroko%20national%20park.jpg" class="card-img-top" alt="Taroko National Park" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Taroko National Park</h5>
+                    <p class="text-muted">Taiwan</p>
+                    <p class="card-text">Taroko National Park is famous for its dramatic marble cliffs, deep river valleys, tunnels, waterfalls, and spectacular mountain scenery. Located in eastern Taiwan, it is known for the remarkable Taroko Gorge and its impressive natural landscapes.</p>
+                    <p><strong>Category:</strong> Nature &amp; Mountain Adventure</p>
+                    <p><strong>Estimated Budget:</strong> $90</p>
+                    <a href="../destinations/taroko-national-park.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+        <div class="destination-slide col-lg-4 col-md-6 cat-city">
+            <div class="card h-100 shadow-sm">
+                <img src="../img/destination/shilin%20night%20market.jpg" class="card-img-top" alt="Shilin Night Market" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    
+                    <h5 class="card-title">Shilin Night Market</h5>
+                    <p class="text-muted">Taiwan</p>
+                    <p class="card-text">Shilin Night Market is one of Taipei&#x27;s most famous and lively night markets, known for its delicious street food, shopping stalls, games, and exciting nighttime atmosphere. Visitors can experience Taiwanese food culture while exploring colorful streets filled with local vendors and entertainment.</p>
+                    <p><strong>Category:</strong> Food &amp; Nightlife</p>
+                    <p><strong>Estimated Budget:</strong> $40</p>
+                    <a href="../destinations/shilin-night-market.html" class="btn btn-primary mt-auto">View Details</a>
+                    <a href="../TopBar/plan.html" class="btn dest-add-btn mt-2">+ Add Destination</a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </section>
+
+        <div class="text-center mt-5">
+            <a href="../index.html" class="btn btn-outline-primary">&larr; Back to Explore Destinations</a>
+        </div>
+    </main>
+
+<footer class="website-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <h3 class="footer-brand">MIREDIAN</h3>
+                <p class="footer-description">Discover beautiful destinations, explore different cultures, and create unforgettable travel experiences with us.</p>
+                <p class="footer-tagline">EXPLORE &bull; DISCOVER &bull; EXPERIENCE</p>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../index.html#popular">Destinations</a></li>
+                    <li><a href="../dashboard.html">Dashboard</a></li>
+                    <li><a href="../report-issue.html">Report an Issue</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Explore Cambodia</h5>
+                <ul class="footer-links"><li><a href="../destinations/angkor-wat.html">Angkor Wat</a></li><li><a href="../destinations/bayon-temple.html">Bayon Temple</a></li><li><a href="../destinations/koh-rong.html">Koh Rong</a></li><li><a href="../destinations/kampot.html">Kampot</a></li></ul>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h5>Contact Us</h5>
+                <ul class="footer-links footer-contact">
+                    <li><a href="tel:+85512345678"><img src="../img/logo/call.jpg" alt="Phone">+855 12 345 678</a></li>
+                    <li><a href="mailto:planwithus@travel.com"><img src="../img/logo/mail.jpg" alt="Email">planwithus@travel.com</a></li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="../img/logo/telegram.jpg" alt="Telegram"></a>
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="../img/logo/fb.jpg" alt="Facebook"></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../img/logo/ig.jpg" alt="Instagram"></a>
+                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../img/logo/x.jpg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom"><p>&copy; 2026 Plan With Us. All Rights Reserved.</p></div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,794 @@
+/* ===================================
+    GENERAL WEBSITE STYLING
+=================================== */
+
+/* 1. Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Website Color Variables */
+:root {
+    --primary-blue: #102F50;
+    --secondary-blue: #1D527A;
+    --soft-aqua: #BDECEF;
+    --light-blue: #EAF4F8;
+    --white: #FFFFFF;
+    --text-dark: #263746;
+    --text-muted: #718096;
+}
+
+/* 3. Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--light-blue);
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+/* 4. Main Content */
+main {
+    min-height: 100vh;
+}
+
+/* 5. Main Headings */
+h1, h2, h3, h4, h5 {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+/* 6. Paragraphs */
+p {
+    color: var(--text-dark);
+}
+
+/* 7. Links */
+a {
+    text-decoration: none;
+}
+
+/* ===================================
+    DESTINATION CARD STYLING
+=================================== */
+
+/* Destination Cards */
+.destination-slide .card {
+    background-color: var(--white);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.destination-slide .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(16, 47, 80, 0.15);
+}
+
+/* Destination Images */
+.destination-slide .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Card Content */
+.destination-slide .card-body {
+    padding: 16px;
+}
+
+/* Destination Name */
+.destination-slide .card-title {
+    color: var(--primary-blue);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+/* Country Name */
+.destination-slide .text-muted {
+    color: var(--text-muted) !important;
+    font-size: 14px;
+}
+
+/* Destination Description */
+.destination-slide .card-text {
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* View Details Button */
+.destination-slide .btn-primary {
+    background-color: var(--primary-blue);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Hover */
+.destination-slide .btn-primary:hover {
+    background-color: var(--secondary-blue);
+}
+
+/* ===================================
+    5. HERO SECTION
+=================================== */
+
+.hero-section {
+    min-height: 550px;
+    background-image:
+        linear-gradient(
+            rgba(16, 47, 80, 0.45),
+            rgba(16, 47, 80, 0.55)
+        ),
+        url("../img/destination/koh.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+/* Small Tagline */
+.hero-tagline {
+    color: var(--soft-aqua);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+.hero-content h1 {
+    color: var(--white);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+/* Description */
+.hero-description {
+    color: var(--white);
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+.hero-button {
+    display: inline-block;
+    background-color: var(--soft-aqua);
+    color: var(--primary-blue);
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--white);
+    color: var(--primary-blue);
+    transform: translateY(-3px);
+}
+/* ===================================
+    6. MIREDIAN WEBSITE FOOTER
+=================================== */
+
+.website-footer {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 60px 0 20px;
+}
+
+/* Footer Brand */
+.footer-brand {
+    color: var(--white);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+/* Footer Description */
+.footer-description {
+    color: #DCEAF2;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 330px;
+}
+
+/* Footer Tagline */
+.footer-tagline {
+    color: var(--soft-aqua);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+/* Footer Headings */
+.website-footer h5 {
+    color: var(--soft-aqua);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    color: #DCEAF2;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* Footer Link Hover */
+.footer-links a {
+    color: #DCEAF2;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--soft-aqua);
+    padding-left: 5px;
+}
+
+/* Footer Divider */
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.25);
+    margin: 35px 0 20px;
+}
+
+/* Copyright */
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #DCEAF2;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* ===================================
+    DESTINATION HORIZONTAL CAROUSEL
+=================================== */
+
+.destination-carousel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+
+.destination-track {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 12px 5px 20px;
+    scroll-snap-type: x mandatory;
+}
+
+/* Desktop: 4 destinations */
+.destination-track > div {
+    flex: 0 0 calc((100% - 60px) / 4);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+/* Destination Images */
+.destination-track .card-img-top {
+    height: 170px !important;
+    object-fit: cover;
+}
+
+/* Laptop, Tablet and iPad: 3 destinations */
+@media (max-width: 1200px) {
+    .destination-track > div {
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+}
+
+/* Phone: 2 destinations */
+@media (max-width: 576px) {
+    .destination-carousel {
+        gap: 5px;
+    }
+
+    .destination-track {
+        gap: 12px;
+    }
+
+    .destination-track > div {
+        flex: 0 0 calc((100% - 12px) / 2);
+    }
+
+    .destination-track .card-img-top {
+        height: 130px !important;
+    }
+}
+
+/* ===================================
+    COMPACT DESTINATION DESCRIPTIONS
+=================================== */
+
+.destination-slide .card-text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 4;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* ===================================
+    MIREDIAN SIDEBAR
+=================================== */
+
+/* Menu Button */
+
+
+/* Sidebar */
+
+/* Close Button */
+
+/* MIREDIAN Logo */
+
+/* Navigation Links */
+
+
+/* Active Link */
+
+/* Background Overlay */
+
+/* FAVORITE HEART BUTTON */
+
+.favorite-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #E85D75;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.favorite-btn:hover {
+    background: #FFF0F3;
+    transform: scale(1.1);
+}
+
+/* ===================================
+    SIDEBAR ICONS AND LABELS
+=================================== */
+
+
+.sidebar-icon {
+    min-width: 28px;
+    width: 28px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+/* MIREDIAN SIDEBAR LOGO */
+.sidebar-logo {
+    display: block;
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto 30px;
+}
+/* MIREDIAN TOP-RIGHT LOGO */
+.top-right-logo {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    z-index: 1000;
+    width: 150px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-right-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* ===================================
+    MIREDIAN DASHBOARD WELCOME
+=================================== */
+
+.dashboard-welcome {
+    background: linear-gradient(135deg, #102F50, #1D527A);
+    padding: 55px 45px;
+    border-radius: 22px;
+    color: white;
+    box-shadow: 0 8px 25px rgba(16, 47, 80, 0.12);
+}
+
+.welcome-content {
+    max-width: 700px;
+}
+
+.welcome-label {
+    color: #BDECEF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.welcome-content h1 {
+    color: white;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.welcome-content p:last-child {
+    color: #E0EDF5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+    .dashboard-welcome {
+        padding: 35px 22px;
+    }
+
+}
+
+/* ===================================
+    DASHBOARD FEATURED DESTINATIONS
+=================================== */
+
+#dashboard-featured-list .destination-slide {
+    width: 100%;
+}
+
+#dashboard-featured-list .card {
+    background-color: var(--white);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#dashboard-featured-list .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(16, 47, 80, 0.15);
+}
+
+#dashboard-featured-list .card-img-top {
+    height: 220px;
+    object-fit: cover;
+
+}
+/* Dashboard Grid Layout */
+#dashboard-featured-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-left: 0;
+    margin-right: 0;
+    --bs-gutter-x: 0;
+}
+
+/* Tablet */
+    @media (max-width: 991px) {
+        #dashboard-featured-list {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+}
+
+/* Mobile */
+    @media (max-width: 575px) {
+        #dashboard-featured-list {
+            grid-template-columns: 1fr;
+        }
+}
+
+/* ===================================
+    MIREDIAN DASHBOARD STATISTICS
+=================================== */
+
+.dashboard-stat-card {
+    padding: 25px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(16, 47, 80, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 47, 80, 0.12);
+}
+
+.stat-icon {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.active-icon {
+    font-weight: 900;
+}
+
+.dashboard-stat-card h6 {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dashboard-stat-card h3 {
+    color: #102F50;
+    font-weight: 750;
+    margin-bottom: 8px;
+}
+
+.dashboard-stat-card p {
+    color: #8493A3;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.destination-section {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.destination-section h2 {
+    margin-left: 40px;
+}
+
+/* ===================================
+    PAGE BEHAVIOUR WITHOUT JAVASCRIPT
+=================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.destination-section,
+.country-section,
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+
+
+
+
+
+
+/* ---------- Dashboard category filter (radio buttons) ---------- */
+.dash-filter input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.dash-filter label {
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    padding: 7px 16px;
+    border: 1px solid var(--secondary-blue);
+    border-radius: 30px;
+    background: var(--white);
+    color: var(--primary-blue);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.dash-filter label:hover {
+    background: var(--soft-aqua);
+}
+
+.dash-filter input:checked + label {
+    background: var(--primary-blue);
+    color: var(--white);
+}
+
+.dash-filter input:focus-visible + label {
+    outline: 3px solid var(--soft-aqua);
+    outline-offset: 2px;
+}
+
+/* Featured is the default view */
+.dash-filter:has(#f-featured:checked) .destination-slide:not(.is-featured) {
+    display: none;
+}
+
+.dash-filter:has(#f-beach:checked) .destination-slide:not(.cat-beach) {
+    display: none;
+}
+
+.dash-filter:has(#f-mountain:checked) .destination-slide:not(.cat-mountain) {
+    display: none;
+}
+
+.dash-filter:has(#f-historical:checked) .destination-slide:not(.cat-historical) {
+    display: none;
+}
+
+.dash-filter:has(#f-cultural:checked) .destination-slide:not(.cat-cultural) {
+    display: none;
+}
+
+.dash-filter:has(#f-nature:checked) .destination-slide:not(.cat-nature) {
+    display: none;
+}
+
+.dash-filter:has(#f-city:checked) .destination-slide:not(.cat-city) {
+    display: none;
+}
+
+/* ---------- Country / region jump links ---------- */
+.country-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* ---------- Detail page ---------- */
+.detail-image {
+    max-height: 520px;
+    object-fit: cover;
+}
+
+/* ---------- Forms (report issue, add / edit destination) ---------- */
+.report-container {
+    max-width: 750px;
+    margin: 70px auto;
+    padding: 35px;
+    background: var(--white);
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(16, 47, 80, 0.08);
+}
+
+.report-container h1 {
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.report-container .form-label {
+    font-weight: 600;
+    color: var(--primary-blue);
+}
+
+.report-container .form-control,
+.report-container .form-select {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.report-btn {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.report-btn:hover {
+    background: var(--secondary-blue);
+    color: var(--white);
+}
+
+/* "Thank you" message: hidden until the address ends with #thanks */
+.form-thanks {
+    display: none;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    background: #DDF4F3;
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.form-thanks:target {
+    display: block;
+}
+
+/* ===================================
+    ADD DESTINATION BUTTON (under View Details)
+=================================== */
+
+.destination-slide .dest-add-btn {
+    border: 1px solid #102F50;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #102F50;
+    font-weight: 600;
+}
+
+.destination-slide .dest-add-btn:hover {
+    background: #BDECEF;
+    color: #102F50;
+}
+
+/* ===================================
+    FOOTER CONTACT
+=================================== */
+
+.footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-contact img {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.footer-social img {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .destination-track .dest-add-btn {
+        padding: 8px 2px;
+        font-size: 12px;
+    }
+}
